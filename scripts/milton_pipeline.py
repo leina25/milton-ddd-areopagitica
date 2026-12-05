@@ -447,7 +447,7 @@ def run():
                  [hubrows['truth'], hubrows['reason'], sumrows['truth'], sumrows['reason']])
     # 표 5.1 (+ 의미장 주)
     rows = []
-    for g, fms in [('후퇴 (심급 어휘)', ['nature', 'charity', 'reason', 'law']), ('지속: 빈도 변화 미검출 (원리 어휘)', ['conscience', 'judgement', 'liberty', 'authority']),
+    for g, fms in [('후퇴 (심급 어휘)', ['nature', 'charity', 'reason', 'law']), ('빈도 변화 미검출 (원리 어휘)', ['conscience', 'judgement', 'liberty', 'authority']),
                    ('상승: 1644년 관용론과 공통', ['truth']), ('상승: 『아레오파기티카』 고유', ['knowledge', 'reading', 'free'])]:
         for i, fm in enumerate(fms):
             rows.append(['' if i else g, 'free / freedom (상승 경향†)' if fm == 'free' else fm, P2(pk(C43, fm)), P2(pk(CED, fm)), P2(pk(CAR, fm)), llstar(LL(CED.f(fm), CAR.f(fm), CED.N, CAR.N))])
