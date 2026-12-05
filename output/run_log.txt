@@ -1,0 +1,6 @@
+실행 시각: 2026-12-05 17:55:13
+Python: 3.13.12 (Windows)
+Book II 투입본 = 원철자 전사본 v2: True
+results.xlsx 작성
+표 38개, 그림 5개
+코퍼스 SHA-256은 corpus/MANIFEST.tsv 참조
