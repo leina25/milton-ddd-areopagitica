@@ -3,15 +3,15 @@
 This project uses generative AI openly. This statement follows the Yonsei University *Guidelines for Researchers on the Use of Generative AI* (ver. 1.0, August 2025) and the National Research Foundation of Korea *Research Ethics Guide on Generative AI for University Researchers* (2026), and the AI disclosure policy of *Digital Scholarship in the Humanities*.
 
 ## Tools
-- General-purpose generative AI assistants: OpenAI ChatGPT, and Anthropic Claude used through the Aside browser agent (2026-07 to 2026-12).
+- Anthropic Claude: Claude Code, used to write and run the Python programs, and Claude used through the Aside agent for collation support (2026-07 to 2026-12).
 - No AI model is called when the analysis runs. Every number in `output/` is produced by the deterministic Python scripts in this repository, and `reproduce.py` checks them against published checksums.
 
 ## What AI did
 | Stage | AI assistance | Human control |
 |---|---|---|
-| Corpus assembly (1644) | Helped assemble and segment working transcriptions from public web sources | Edition policy (original spelling, printed errata, treatment of compositorial errors) set by the author |
+| Corpus assembly (1644) | Claude Code helped assemble and segment working transcriptions from public web sources | Edition policy (original spelling, printed errata, treatment of compositorial errors) set by the author |
 | Collation with page images | Assisted in reading 17th-century type from the page images and in listing differences between witnesses | Every change is logged reading by reading (`corpus/logs/`); a sample of the lexical differences was re-checked against the images |
-| Code | Drafted and revised the analysis scripts | Statistical design (measures, thresholds, corrections, controls) chosen by the author; scripts are open for inspection |
+| Code | Claude Code drafted and revised the Python analysis programs; all reported numbers were obtained by running them | Statistical design (measures, thresholds, corrections, controls) chosen by the author; scripts are open for inspection |
 | Checking | Compared script output with the dissertation tables cell by cell | Discrepancies resolved by the author |
 
 ## What AI did not do
@@ -26,7 +26,7 @@ Historical corpus work has been limited by the cost of producing and checking ac
 
 # 생성형 AI 활용 공개 (요약)
 
-- 사용 도구: OpenAI ChatGPT, Anthropic Claude(Aside 브라우저 에이전트), 2026년 7~12월.
-- 활용 범위: 1644 증보판 작업용 전사본 조립, 원본 이미지 판독 보조와 판본 차이 목록 작성, 분석 코드 초안과 수정, 결과 표와 논문 표 대조.
+- 사용 도구: Anthropic Claude Code(파이썬 프로그램 작성), Claude(Aside 에이전트, 원본 대조 판독 보조), 2026년 7~12월.
+- 활용 범위: Claude Code로 코퍼스 전처리와 계량 분석 파이썬 프로그램을 만들고, 그 프로그램을 실행해 모든 수치를 얻음. 1644 증보판 작업용 전사본 조립, 원본 이미지 판독 보조와 판본 차이 목록 작성, 결과 표와 논문 표 대조.
 - 활용하지 않은 범위: 연구 질문, 2단계 모델, 결과 해석, 데이터 값 생성. 분석 실행 중에는 AI를 호출하지 않으며 모든 수치는 공개 스크립트로 재현된다.
 - 모든 판독 변경은 `corpus/logs/`에 한 건씩 기록했고, 최종 책임은 연구자에게 있다.
