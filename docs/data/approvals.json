@@ -1,4 +1,1250 @@
 {
-  "_about": "Researcher approval of each AI-assisted reading. Keys are log:record_id. status = approved | revised. Written from the website review mode (Verification > Review mode > Export) and committed here.",
-  "records": {}
+ "_about": "Researcher approval of each AI-assisted reading. Keys are log:record_id. status = approved | revised. Written from the website review mode (Verification > Review mode > Export) and committed here.",
+ "records": {
+  "collation:I001": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I002": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I003": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I004": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I005": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I006": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I007": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I008": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I009": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I010": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I011": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I012": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I013": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I014": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I015": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I016": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I017": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I018": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I019": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I020": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I021": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I022": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I023": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I024": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I025": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I026": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I027": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I028": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I029": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I030": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I032": {
+   "status": "revised",
+   "date": "2026-12-05",
+   "note": "p92 last line ends 'Pontifi-' (catchword 'cial'); p93 L2 begins 'cial' - the print reads 'Pontificial' with a single l, not 'Pontificiall'. The corpus now reads 'Pontificial' (see I161); this record's reading is stale."
+  },
+  "collation:I033": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I034": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I035": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I036": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I037": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I038": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I039": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I040": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I041": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I042": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I043": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I044": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I045": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I046": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I047": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I048": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I049": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I050": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I051": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I052": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I053": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I054": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I055": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I056": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I057": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I058": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I059": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I060": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I061": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I062": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I063": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I064": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I065": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I066": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I067": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I068": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I069": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I070": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I071": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I072": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I073": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I074": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I075": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I076": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I077": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I078": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I079": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I080": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I081": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I082": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I083": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I084": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I085": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I086": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I087": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I088": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I089": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I090": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I091": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I092": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I093": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I094": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I095": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I096": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I097": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I098": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I099": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I100": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I101": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I102": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I103": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I104": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I105": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I106": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I107": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I108": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I109": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I110": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I111": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I112": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I113": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I114": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I115": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I116": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I117": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I118": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I119": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I120": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I121": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I122": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I123": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I124": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I125": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I126": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I127": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I128": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I129": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I130": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I131": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I132": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I133": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I134": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I135": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I136": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I137": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I138": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I139": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I140": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I141": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I142": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I143": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I144": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I145": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I146": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I147": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I148": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I149": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I150": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I151": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I152": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I153": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I154": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I155": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I156": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I157": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I158": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I159": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I160": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I161": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I162": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I163": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:I164": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M001": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M002": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M003": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M004": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M005": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M006": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M007": {
+   "status": "revised",
+   "date": "2026-12-05",
+   "note": "p42 (printed p28): the print reads 'Malachy' in italic (M-a-l-a-c-h-y), and the Wikisource witness also reads Malachy. 'Mulachy' looks like a misreading of the italic a as u - restore 'Malachy'."
+  },
+  "collation:M008": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M009": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M010": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M011": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M012": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M013": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M014": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M015": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M016": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M017": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M018": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M019": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M020": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M021": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M022": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M023": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M024": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M025": {
+   "status": "revised",
+   "date": "2026-12-05",
+   "note": "p64 L13 (printed p50) reads 'Lawes' in 'the fourth book of his Lawes' (clear L-a-w-e-s), and the corpus at this line also reads 'Lawes'. The record's 'lewes' is not supported here; the corpus's one 'lewes' stands at 'his lewes of divorce', another passage."
+  },
+  "collation:M026": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M027": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M028": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M029": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M030": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "collation:M031": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G01": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G02": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G03": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G04": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G05": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G06": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G07": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G08": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G09": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G10": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G11": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G12": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G13": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G14": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "gaps:G15": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:quadragesunal": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:slaics": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:musclesse": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:lipels": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:Ennuch": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:demostrative": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:sollies": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:satting": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:sidler": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:prosusenes": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:desicient": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:doublesse": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:aud": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:him'elf": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:sist": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:reslects": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:lustian": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:my sear,": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:sustient": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:Deminican": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:ethereall and and fist essence": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:Neso": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:presious": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:shouldiership": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:canonicall flight": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:like a punic": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "keying:cannot be found. Christ": {
+   "status": "revised",
+   "date": "2026-12-05",
+   "note": "Printed p28, line 'which is now thought cannot be found. Christ urg'd it as where-': the word is 'found' - the first letter has the f's right-hand hook over the o and a crossbar at 2400 and 4000 px, unlike the long s of 'Christ' beside it. This copy prints 'found', so the emendation to 'sound' is not supported; revert."
+  },
+  "keying:Eutopian politics": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:E001": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:E002": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:E003": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:E004": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:E005": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:E006": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:R001": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:R002": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:R003": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:U001": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:U002": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  },
+  "errata:R004": {
+   "status": "approved",
+   "date": "2026-12-05",
+   "note": ""
+  }
+ }
 }

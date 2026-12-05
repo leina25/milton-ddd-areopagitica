@@ -31,9 +31,13 @@ Abbreviations: DDD43 = 1643 first edition; BODY = 1644 Books I–II; EP = 1644 e
 | S0_corpus | Corpus composition and size |
 | S1-1 | Key concepts DDD43 vs BODY (12 concepts, LL ≥ 8.21) |
 | S1-2 | Collocates (±5) |
+| S1-2b | Word-form keyness DDD43 vs BODY with function words and one-letter forms kept (`keyword_mode: form_all`) |
+| S1-2c | Top 15 collocates of *law* and *reason* by edition and in AREO, ties at the fifteenth frequency included; AREO rows from two co-occurrences up |
 | S1-3, S1-3b, S1-3c | Sentence alignment summary, examples, per-sentence best scores |
 | S1-4, S1-5 | Legal and theological terms; words of added argument |
 | S2-1 … S2-8 | Three-corpus comparisons: concepts, legal chains, keywords, shared concepts, co-occurrence network, discourse space, reconfiguration, collocates of liberty |
+| S2-3b | Word-form keyness EP vs BODY with function words and one-letter forms kept |
+| S2-5b | Concept co-occurrence network (±10) for the *liberty* and *free* hubs, DDD43 / BODY / AREO |
 | S2x-1, S2x-2 | Segment distribution and mean position in AREO |
 | T-1 … T-4 | Profile and keyness of EP |
 | COLL_3 | Collocates of conscience, AREO vs TOL |
