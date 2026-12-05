@@ -8,7 +8,7 @@
   "license": "cc-by-sa-4.0",
   "keywords": ["John Milton", "The Doctrine and Discipline of Divorce", "Areopagitica", "early modern English", "original spelling", "EEBO-TCP", "corpus linguistics", "intertextuality", "digital humanities", "reproducibility"],
   "language": "eng",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "related_identifiers": [
     {"identifier": "https://github.com/leina25/milton-ddd-areopagitica", "relation": "isSupplementTo", "scheme": "url"}
   ]
