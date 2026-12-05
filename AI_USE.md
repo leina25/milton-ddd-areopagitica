@@ -10,7 +10,7 @@ This project uses generative AI openly. This statement follows the Yonsei Univer
 | Stage | AI assistance | Human control |
 |---|---|---|
 | Corpus assembly (1644) | Helped assemble and segment working transcriptions from public web sources | Edition policy (original spelling, printed errata, treatment of compositorial errors) set by the author |
-| Collation with page images | Assisted in reading 17th-century type from the page images and in listing differences between witnesses | Every change is logged reading by reading (`corpus/logs/`); lexical differences were re-checked against the images |
+| Collation with page images | Assisted in reading 17th-century type from the page images and in listing differences between witnesses | Every change is logged reading by reading (`corpus/logs/`); a sample of the lexical differences was re-checked against the images |
 | Code | Drafted and revised the analysis scripts | Statistical design (measures, thresholds, corrections, controls) chosen by the author; scripts are open for inspection |
 | Checking | Compared script output with the dissertation tables cell by cell | Discrepancies resolved by the author |
 
