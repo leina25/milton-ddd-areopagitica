@@ -4,11 +4,14 @@ title: "Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and R
 type: dataset
 version: 1.0.1
 date-released: 2026-12-05
-doi: 10.5281/zenodo.24857903
+doi: 10.5281/zenodo.24858086
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24857903
     description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.24858086
+    description: Version 1.0.1 (cited in the dissertation)
 authors:
   - family-names: Kim
     given-names: Suyung
