@@ -1,0 +1,8 @@
+﻿"law·reason 연어 상위 15(공기빈도 동률 포함; 문맥창 ±5어, 기능어 제외) — 판본별·『아레오파기티카』(2회 이상)"
+개념어,코퍼스,노드 빈도,공기빈도 하한,수록 어형 수,상위 연어(공기빈도),MI
+law (좁은 정의),1643 초판,182,3회 이상,15개,"god(17), moses(16), judicial(8), divorce(7), made(7), nature(7), sin(7), man(6), canon(5), reason(5), men(4), ill(4), moral(4), whole(4), politick(4)","god:0.6, moses:2.14, judicial:3.43, divorce:0.25, made:1.4, nature:0.85, sin:1.88, man:-0.39, canon:2.6, reason:0.56, men:0.31, ill:1.69, moral:2.14, whole:1.9, politick:4.01"
+law (좁은 정의),1644 본문,363,3회 이상,17개,"god(28), moses(27), nature(12), divorce(11), man(11), sin(11), good(10), end(9), judicial(9), reason(8), made(8), judiciall(7), saith(7), matter(6), whole(6), moral(6), giver(6)","god:0.5, moses:1.84, nature:0.86, divorce:-0.04, man:-0.42, sin:1.0, good:0.37, end:0.84, judicial:2.58, reason:0.51, made:0.65, judiciall:3.54, saith:1.12, matter:1.58, whole:1.65, moral:1.9, giver:3.32"
+law (좁은 정의),아레오파기티카,19,2회 이상,2개,"great(3), giver(2)","great:3.29, giver:5.98"
+reason,1643 초판,56,3회 이상,5개,"law(4), scripture(3), paul(3), st(3), nature(3)","law:-0.08, scripture:3.3, paul:2.88, st:2.42, nature:1.33"
+reason,1644 본문,84,3회 이상,13개,"law(8), nature(5), men(4), prove(3), first(3), divorce(3), due(3), equall(3), scripture(3), paul(3), morall(3), right(3), command(3)","law:-0.01, nature:1.71, men:1.55, prove:3.31, first:1.4, divorce:0.19, due:2.77, equall:3.84, scripture:3.01, paul:2.62, morall:3.21, right:2.84, command:1.49"
+reason,아레오파기티카,24,2회 이상,5개,"kills(4), image(2), together(2), gave(2), freedom(2)","kills:6.23, image:5.65, together:3.77, gave:5.23, freedom:4.91"
