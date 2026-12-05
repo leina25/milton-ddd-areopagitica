@@ -12,6 +12,10 @@ It is, to our knowledge, the first openly available, edition-separated original-
 
 Browse the texts, track Milton's revision from 1643 to 1644 sentence by sentence, search the concordance, compute frequencies and keyness, inspect every AI-assisted reading next to its page image with its approval status, check reproducibility, and view every result table and editorial log at **https://leina25.github.io/milton-ddd-areopagitica/** (no installation needed). The site is built from this repository by `python scripts/build_site.py`.
 
+## Changes in v1.3.1
+
+Table labels only (no numbers changed): in TH_3.2 the trend column now reads "변화 미검출" (not significant), "보정 전만 유의" (significant before Bonferroni correction only) or "증가/감소(보정 후 유의)"; in TH_4.2 "유지" became "변화 미검출"; in TH_5.1 the group label reads "지속: 빈도 변화 미검출 (원리 어휘)" and free is marked "(상승 경향†)", matching the dissertation.
+
 ## Changes in v1.3.0
 
 Hyphenated or spaced spellings of *commonwealth* (Common-wealth, Common wealth, Common-weal) are now counted as one word (`token_normalize` in `config/settings.json`). Previously they were split and missed by the *commonwealth* and public-space lemma families. Token totals change slightly (1643: 22,018; 1644 body: 36,189; epistle: 3,493; Areopagitica unchanged) and per-1,000 values shift in the second decimal place; one significance mark changes (public-space vocabulary, Bucer epistle vs 1644 body: *** -> ****). All tables were regenerated and the reference checksums updated. The raw transcriptions are unchanged.
