@@ -12,6 +12,10 @@ It is, to our knowledge, the first openly available, edition-separated original-
 
 Browse the texts, track Milton's revision from 1643 to 1644 sentence by sentence, search the concordance, compute frequencies and keyness, inspect every AI-assisted reading next to its page image with its approval status, check reproducibility, and view every result table and editorial log at **https://leina25.github.io/milton-ddd-areopagitica/** (no installation needed). The site is built from this repository by `python scripts/build_site.py`.
 
+## Changes in v1.3.0
+
+Hyphenated or spaced spellings of *commonwealth* (Common-wealth, Common wealth, Common-weal) are now counted as one word (`token_normalize` in `config/settings.json`). Previously they were split and missed by the *commonwealth* and public-space lemma families. Token totals change slightly (1643: 22,018; 1644 body: 36,189; epistle: 3,493; Areopagitica unchanged) and per-1,000 values shift in the second decimal place; one significance mark changes (public-space vocabulary, Bucer epistle vs 1644 body: *** -> ****). All tables were regenerated and the reference checksums updated. The raw transcriptions are unchanged.
+
 ## Quick start
 
 ```
@@ -27,10 +31,10 @@ python reproduce.py
 
 | Text | File (analysis input) | Tokens | Base text |
 |---|---|---|---|
-| *The Doctrine and Discipline of Divorce*, 1643 (1st ed.) | `corpus/input/DDD1643.txt` | 22,022 | EEBO-TCP A70591 (Wing M2108), 2 printed errata applied |
-| DDD 1644 (2nd ed.), Book I | `corpus/input/DDD1644_BookI.txt` | 12,884 | Transcription collated word by word against the 1644 page images (UC copy, HathiTrust uc1.31175035188625) |
-| DDD 1644 (2nd ed.), Book II | `corpus/input/DDD1644_BookII.txt` | 23,317 | same |
-| DDD 1644, epistle "To the Parlament" | `corpus/input/DDD1644_epistle.txt` | 3,495 | same |
+| *The Doctrine and Discipline of Divorce*, 1643 (1st ed.) | `corpus/input/DDD1643.txt` | 22,018 | EEBO-TCP A70591 (Wing M2108), 2 printed errata applied |
+| DDD 1644 (2nd ed.), Book I | `corpus/input/DDD1644_BookI.txt` | 12,883 | Transcription collated word by word against the 1644 page images (UC copy, HathiTrust uc1.31175035188625) |
+| DDD 1644 (2nd ed.), Book II | `corpus/input/DDD1644_BookII.txt` | 23,306 | same |
+| DDD 1644, epistle "To the Parlament" | `corpus/input/DDD1644_epistle.txt` | 3,493 | same |
 | *Areopagitica*, 1644 | `corpus/input/AREO1644.txt` | 18,015 | EEBO-TCP A50883 (Wing M2092); 15 gaps restored from the UC copy (HathiTrust 100158354); 35 keying errors checked against EEBO images |
 | Control: epistles to Parliament in *The Judgement of Martin Bucer* (1644) and *Tetrachordon* (1645) | `corpus/control/` | | EEBO-TCP A69646, A89158 |
 | Topic control: Williams, *The Bloudy Tenent*; Robinson, *Liberty of Conscience*; Walwyn, *The Compassionate Samaritane* (all 1644) | `corpus/topic_control/` | | EEBO-TCP A66445, A91883, A97096 |
