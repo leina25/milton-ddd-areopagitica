@@ -1,0 +1,6 @@
+﻿"표 4.4 truth와 reason의 개념 공기 (문맥창 ±10어, 원빈도, 21개 개념)"
+노드,1643년 초판,1644년 증보판 전체,『아레오파기티카』
+truth,"god(3), divorce(2), knowledge(2), reason(1), liberty(1), free(1), marriage(1), charity(1)","god(5), book(2), liberty(2), reason(2), divorce(2), knowledge(2), conscience(1), free(1), marriage(1), law(1), charity(1)","knowledge(8), free(5), custom(3), god(2), reason(2), judgement(1), error(1), law(1), liberty(1), scripture(1), licence(1), reform(1)"
+reason,"law(9), nature(7), divorce(6), scripture(3), god(3), marriage(3), liberty(1), truth(1), custom(1), free(1), charity(1), conscience(1)","law(15), divorce(11), nature(10), god(6), knowledge(4), charity(4), scripture(3), judgement(3), free(2), truth(2), marriage(2), custom(1), conscience(1), reform(1)","book(6), god(4), reading(3), free(3), truth(2), error(1), knowledge(1), reform(1)"
+truth의 연결 개념 수(2회 이상) / 연결 강도,3 / 12,6 / 20,5 / 27
+reason의 연결 개념 수(2회 이상) / 연결 강도,6 / 37,11 / 65,5 / 21
