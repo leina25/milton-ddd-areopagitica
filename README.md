@@ -12,6 +12,10 @@ It is, to our knowledge, the first openly available, edition-separated original-
 
 Browse the texts, track Milton's revision from 1643 to 1644 sentence by sentence, search the concordance, compute frequencies and keyness, inspect every AI-assisted reading next to its page image with its approval status, check reproducibility, and view every result table and editorial log at **https://leina25.github.io/milton-ddd-areopagitica/** (no installation needed). The site is built from this repository by `python scripts/build_site.py`.
 
+## Changes in v1.3.2
+
+Label only: TH_5.1 group label "빈도 변화 미검출 (원리 어휘)" (the word 지속 is reserved for the relation type in the dissertation). No numbers changed.
+
 ## Changes in v1.3.1
 
 Table labels only (no numbers changed): in TH_3.2 the trend column now reads "변화 미검출" (not significant), "보정 전만 유의" (significant before Bonferroni correction only) or "증가/감소(보정 후 유의)"; in TH_4.2 "유지" became "변화 미검출"; in TH_5.1 the group label reads "지속: 빈도 변화 미검출 (원리 어휘)" and free is marked "(상승 경향†)", matching the dissertation.
@@ -84,9 +88,9 @@ Generative AI was used openly in this project, and how it was used is documented
 
 Please cite both the dataset and the dissertation. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24863367
+> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.2) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24857903
 
-All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.0 is the version cited in the dissertation (website with revision tracking, verification record and reproducibility page; Common-wealth counting corrected).
+All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.2 is the version cited in the dissertation (website with revision tracking, verification record and reproducibility page; Common-wealth counting corrected).
 
 ## License
 
