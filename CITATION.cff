@@ -14,7 +14,7 @@ identifiers:
     description: Version 1.0.0 (used in the dissertation)
 authors:
   - family-names: Kim
-    given-names: Suyong
+    given-names: Suyung
     affiliation: "Department of English Language and Literature, Yonsei University"
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/leina25/milton-ddd-areopagitica"
@@ -35,7 +35,7 @@ preferred-citation:
   title: "An Intertextual Study of John Milton's The Doctrine and Discipline of Divorce and Areopagitica: The Reconfiguration of the Discourse of Liberty and Its Public Turn"
   authors:
     - family-names: Kim
-      given-names: Suyong
+      given-names: Suyung
   institution:
     name: "Yonsei University"
   department: "Department of English Language and Literature"

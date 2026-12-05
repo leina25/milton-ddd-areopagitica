@@ -9,7 +9,7 @@
 - Working text: assembled in July 2026 from public web transcriptions (structural scaffold: Roman Law Library, Université Grenoble Alpes; verification: Wikisource transcription of the 1644 DjVu facsimile).
 - Final text: collated word by word with the page images of the University of California copy (digitised by Google; HathiTrust https://hdl.handle.net/2027/uc1.31175035188625), covering the dedicatory epistle and Books I–II (88 printed pages). 161 readings corrected (56 lexical, word order or omission; 105 spelling). Compositorial errors are kept in their printed form, as in TCP practice; 4 physical lacunae restored from context. Log: `corpus/logs/DDD1644_image_collation_2026-11-28.tsv`; earlier cross-validation: `corpus/logs/DDD1644_crossvalidation_report.md`, `DDD1644_BookII_errata_log_v2.tsv`.
 - Only one copy was collated; press variants between copies were not examined.
-- License: CC BY-SA 4.0 (credit: Wikisource contributors; Kim Suyong for collation and correction).
+- License: CC BY-SA 4.0 (credit: Wikisource contributors; Kim Suyung for collation and correction).
 
 ## *Areopagitica* (`corpus/raw/AREO1644_TCP-A50883.txt`)
 - Milton, *Areopagitica* (London, 1644). EEBO-TCP A50883, Wing M2092. Public domain (CC0).

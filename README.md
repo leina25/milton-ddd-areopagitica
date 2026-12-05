@@ -4,7 +4,7 @@
 
 This repository contains the original-spelling corpora, analysis code, and complete numerical output behind the doctoral dissertation
 
-> Kim Suyong (김수영). *An Intertextual Study of John Milton's* The Doctrine and Discipline of Divorce *and* Areopagitica*: The Reconfiguration of the Discourse of Liberty and Its Public Turn.* Ph.D. dissertation, Department of English Language and Literature, Yonsei University (submitted for February 2027).
+> Kim Suyung (김수영). *An Intertextual Study of John Milton's* The Doctrine and Discipline of Divorce *and* Areopagitica*: The Reconfiguration of the Discourse of Liberty and Its Public Turn.* Ph.D. dissertation, Department of English Language and Literature, Yonsei University (submitted for February 2027).
 
 It is, to our knowledge, the first openly available, edition-separated original-spelling corpus of *The Doctrine and Discipline of Divorce* (1643 first edition; 1644 revised edition, Books I–II and the dedicatory epistle "To the Parlament"), aligned with *Areopagitica* (1644) and with control texts, together with a one-command pipeline that regenerates every table in the dissertation.
 
@@ -70,7 +70,7 @@ Generative AI was used openly in this project, and how it was used is documented
 
 Please cite both the dataset and the dissertation. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Kim, Suyong. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24857904
+> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24857904
 
 All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.0.0 is the version used in the dissertation.
 
