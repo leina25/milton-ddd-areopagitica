@@ -2,7 +2,8 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const TOKRE = /[A-Za-zÆæ]+(?:['’][A-Za-zÆæ]+)*/g;
-const tokens = t => (t.match(TOKRE) || []).map(w => w.toLowerCase().replace(/’/g, "'"));
+const NORMRE = /\b([Cc])ommon(?:-\s*|\s+)(wealths?|weals?)\b/g; // v1.3.0: Common-wealth / Common wealth counted as one word
+const tokens = t => (t.replace(NORMRE, '$1ommon$2').match(TOKRE) || []).map(w => w.toLowerCase().replace(/’/g, "'"));
 const fmt = (x, d = 2) => Number(x).toFixed(d);
 const RAW = 'https://raw.githubusercontent.com/leina25/milton-ddd-areopagitica/main/';
 let META = null; const CACHE = {}; let ALIGN = null;
@@ -134,7 +135,9 @@ INIT.search = () => {
       for (const u of t.units) {
         const ws = u.t.split(/\s+/);
         ws.forEach((w, i) => {
-          const tk = (w.match(TOKRE) || []).map(x => x.toLowerCase().replace(/’/g, "'"));
+          let ww = w; if (/^common-?$/i.test(w.replace(/[^A-Za-z-]/g, '')) && /^weal/i.test(ws[i + 1] || '')) ww = 'Common' + ws[i + 1];
+          if (/^weal/i.test(w) && i > 0 && /^common-?$/i.test(ws[i - 1].replace(/[^A-Za-z-]/g, ''))) return;
+          const tk = (ww.replace(NORMRE, '$1ommon$2').match(TOKRE) || []).map(x => x.toLowerCase().replace(/’/g, "'"));
           if (tk.some(x => re.test(x))) {
             n++;
             if (rows.length < 1000) rows.push({ loc: `${cmeta(id).short} ${u.b ? u.b + ' ' + u.c + ' ' : ''}${t.unit === 'sentence' ? 's.' : '¶'}${u.n}`, l: ws.slice(Math.max(0, i - ctx), i).join(' '), k: w, r: ws.slice(i + 1, i + 1 + ctx).join(' ') });
