@@ -193,7 +193,7 @@ def run():
         ['1644 본문 Book I', CB1.N, ''], ['1644 본문 Book II', CB2.N, '원철자 전사본 v2와 토큰 단위 일치: ' + ('예' if bookII_ok else '아니오')],
         ['1644 본문 (I+II)', C44.N, f'초판 대비 {C44.N / C43.N:.2f}배'], ['1644 헌정 서한', CEP.N, ''],
         ['1644 증보판 전체(서한+본문)', CED.N, f'초판 대비 {CED.N / C43.N:.2f}배'],
-        ['아레오파기티카', CAR.N, 'EEBO-TCP A50883 (Wing M2092), 결락 15곳 복원, 키잉 오류 35건 보정']])
+        ['아레오파기티카', CAR.N, 'EEBO-TCP A50883 (Wing M2092), 결락 15곳 복원, 키잉 오류 35곳 점검(31곳 수정, 4곳 인쇄형 유지)']])
 
     # ---------- S1: 1643 초판 -> 1644 본문
     fams12 = ['liberty', 'truth', 'charity', 'reason', 'conscience', 'nature', 'authority', 'law', 'marriage', 'divorce', 'free', 'custom']
@@ -210,6 +210,39 @@ def run():
             res, n = top_colloc(c, fm, mf, 6)
             rows.append([LAB[fm], c.name, n, ', '.join(f'{w}({o})' for w, o, mi in res), ', '.join(f'{w}:{mi}' for w, o, mi in res)])
     R['S1-2_collocates'] = (f"연어 (±{CFG['collocation_window']}어, 기능어 제외, 공기빈도순)", ['개념어', '코퍼스', '노드 빈도', '상위 연어(공기빈도)', 'MI'], rows)
+    # S1-2b: 어형 단위 키워드(기능어 포함) — 초판 vs 증보판 본문
+    KWMODE = CFG.get('keyword_mode', 'form_all')
+    def form_keywords(cA, cB, labA, labB):
+        """어형 단위 키워드. keyword_mode='form_all'이면 기능어·2자 미만 어형을 제외하지 않는다."""
+        skip = (lambda w: len(w) < 2 or w in STOP) if KWMODE != 'form_all' else (lambda w: False)
+        rows = []
+        for w in set(cA.C) | set(cB.C):
+            a, b = cA.C[w], cB.C[w]
+            if a + b < CFG['keyword_min_total'] or skip(w): continue
+            ll = LL(a, b, cA.N, cB.N)
+            if ll < CFG['ll_thresholds']['****']: continue
+            rows.append((w, ll, a, b))
+        rows.sort(key=lambda r: (-r[1], r[0]))
+        return [[i, w, f'{ll:.1f}', a, r2(a / cA.N * PER), b, r2(b / cB.N * PER), labA if a / cA.N > b / cB.N else labB]
+                for i, (w, ll, a, b) in enumerate(rows, 1)]
+    KWTH = CFG['ll_thresholds']['****']; KWMIN = CFG['keyword_min_total']
+    R['S1-2b_keywords_1643_vs_1644body_form'] = (f'핵심어(어형 단위, 기능어·2자 미만 포함; keyword_mode={KWMODE}): 1643년 초판 vs 1644년 본문 (LL ≥ {KWTH}, 최소 총빈도 {KWMIN})',
+        ['순위', '어형', 'LL', '1643 원빈도', '1643 /1,000어', '1644 본문 원빈도', '1644 본문 /1,000어', '우세'], form_keywords(C43, C44, '1643 초판', '1644 본문'))
+    # S1-2c: law·reason 연어 상위 15(동률 포함) — 판본별·『아레오파기티카』
+    def colloc_top(c, fam, minf, top=15):
+        co, n = colloc(c, fam, CFG['collocation_window'])
+        res = [(w, o) for w, o in co.most_common() if o >= minf and w not in STOP and not FAM[fam].fullmatch(w) and len(w) >= 2]
+        if len(res) > top:
+            cut = res[top - 1][1]; res = [r for r in res if r[1] >= cut]
+        win = 2 * CFG['collocation_window']
+        return res, n, ', '.join(f'{w}({o})' for w, o in res), ', '.join(f'{w}:{r2(math.log2(o * c.N / (n * c.C[w] * win)))}' for w, o in res)
+    rows = []
+    for fm in ['law', 'reason']:
+        for c, minf in [(C43, CFG['collocation_min_freq'][fm]), (C44, CFG['collocation_min_freq'][fm]), (CAR, 2)]:
+            res, n, txt, mis = colloc_top(c, fm, minf)
+            rows.append([LAB[fm], c.name, n, f'{minf}회 이상', f'{len(res)}개', txt, mis])
+    R['S1-2c_collocates_law_reason_top15'] = (f"law·reason 연어 상위 15(공기빈도 동률 포함; 문맥창 ±{CFG['collocation_window']}어, 기능어 제외) — 판본별·『아레오파기티카』(2회 이상)",
+        ['개념어', '코퍼스', '노드 빈도', '공기빈도 하한', '수록 어형 수', '상위 연어(공기빈도)', 'MI'], rows)
     al, ex, detail, AL_RAW = tfidf_alignment()
     R['S1-3_alignment_tfidf'] = ('문장 대응 (TF-IDF 코사인)', ['항목', '값'], al)
     R['S1-3b_alignment_examples'] = ('대표 대응쌍', ['검색 구절(1643)', 'cos', '1644 위치', '1644 대응 문장(앞 200자)'], ex)
@@ -274,23 +307,31 @@ def run():
     R['S2-3_keywords_1644_vs_areo'] = ('핵심어(어형 단위): 1644 증보판 vs 아레오 (LL≥15.13)', ['구분', '상위 판별어 (LL)'], [
         ['1644 증보판 특징어', ', '.join(f'{w}({x:.1f})' for w, x, s in [y for y in kw if y[2] == 'ED'][:k])],
         ['아레오 특징어', ', '.join(f'{w}({x:.1f})' for w, x, s in [y for y in kw if y[2] == 'AR'][:k])]])
+    # S2-3b: 어형 단위 키워드(기능어 포함) — 헌정 서한 vs 증보판 본문
+    R['S2-3b_keywords_epistle_vs_body_form'] = (f'핵심어(어형 단위, 기능어·2자 미만 포함; keyword_mode={KWMODE}): 1644년 서한 vs 1644년 본문 (LL ≥ {KWTH}, 최소 총빈도 {KWMIN})',
+        ['순위', '어형', 'LL', '서한 원빈도', '서한 /1,000어', '본문 원빈도', '본문 /1,000어', '우세'], form_keywords(CEP, C44, '서한', '본문'))
     rows = []
     for fm in ['conscience', 'liberty', 'free', 'reason', 'reform', 'truth']:
         a, b = CED.f(fm), CAR.f(fm); ll = LL(a, b, CED.N, CAR.N)
         rows.append([LAB[fm], r2(a / CED.N * PER), r2(b / CAR.N * PER), round(ll, 1), sig(ll), '1644' if a / CED.N > b / CAR.N else '아레오'])
     R['S2-4_shared_concepts'] = ('공유 개념: 1644 증보판 vs 아레오', ['개념', '1644 /1천', '아레오 /1천', 'LL', '유의성', '우세'], rows)
-    NET = CFG['network_concepts']; rows = []
-    for c in three:
+    NET = CFG['network_concepts']
+    def concept_conn(c, hub):
         lab = [next((x for x in NET if FAM[x].fullmatch(w)), None) for w in c.t]; pairs = collections.Counter()
         for i, l in enumerate(lab):
             if not l: continue
             for j in range(i + 1, min(c.N, i + CFG['network_window'] + 1)):
                 m = lab[j]
                 if m and m != l: pairs[tuple(sorted((l, m)))] += 1
-        for hub in ['truth', 'reason']:
-            conn = {(a if b == hub else b): n for (a, b), n in pairs.items() if hub in (a, b)}
-            rows.append([hub, c.name, len(conn), sum(conn.values()), ', '.join(f'{k}({v})' for k, v in sorted(conn.items(), key=lambda x: -x[1]))])
+        return {(a if b == hub else b): n for (a, b), n in pairs.items() if hub in (a, b)}
+    def net_row(hub, c):
+        conn = concept_conn(c, hub)
+        return [hub, c.name, len(conn), sum(conn.values()), ', '.join(f'{k}({v})' for k, v in sorted(conn.items(), key=lambda x: -x[1]))]
+    rows = [net_row(hub, c) for c in three for hub in ['truth', 'reason']]
     R['S2-5_concept_network'] = (f"개념 공기 네트워크 (±{CFG['network_window']}어, {len(NET)}개 개념)", ['허브', '코퍼스', '연결 개념 수', '총 연결 강도', '연결 내역'], rows)
+    # S2-5b: liberty·free 허브의 개념 공기(±10) — 1643 초판 / 1644 본문 / 『아레오파기티카』
+    rows = [net_row(hub, c) for hub in ['liberty', 'free'] for c in (C43, C44, CAR)]
+    R['S2-5b_concept_network_liberty_free'] = (f"개념 공기 네트워크: liberty·free 허브 (±{CFG['network_window']}어, {len(NET)}개 개념; 1644는 본문)", ['허브', '코퍼스', '연결 개념 수', '총 연결 강도', '연결 내역'], rows)
     rows = [[LAB[fm]] + tri(fm) for fm in ['private', 'wife', 'public', 'nation', 'england', 'state', 'parlament', 'people', 'commonwealth', 'city']]
     rat = [c.f('private') / c.f('public') for c in three]
     rows.append(['사적 대 공적 비율'] + [f'{x:.2f} : 1' if x >= 1 else f'1 : {1 / x:.1f}' for x in rat])

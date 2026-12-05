@@ -51,6 +51,8 @@
   "verbatim_min": 0.95
  },
  "segments": 10,
+ "keyword_mode": "form_all",
+ "keyword_mode_notes": "form_all: 어형 단위 키워드에서 기능어(config/stopwords.txt)와 2자 미만 어형을 제외하지 않는다(S2-3b 서한↔본문, S1-2b 초판↔증보판 본문; v1.3.3). form_lexical: 제외한다.",
  "keyword_min_total": 5,
  "keyword_top": 10,
  "token_normalize": [
