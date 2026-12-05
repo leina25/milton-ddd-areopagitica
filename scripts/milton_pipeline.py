@@ -340,7 +340,8 @@ def run():
     cb17 = bonferroni(len(f17)); rows = []
     for lab, fm in f17:
         a, b = C43.f(fm), C44.f(fm); ll = LL(a, b, C43.N, C44.N); s = st4(ll) or 'n.s.'
-        trend = '유지' if s == 'n.s.' else ('증가' if b / C44.N > a / C43.N else '감소')
+        up = '증가' if b / C44.N > a / C43.N else '감소'
+        trend = '변화 미검출' if s == 'n.s.' else ('보정 전만 유의' if ll < cb17 else f'{up}(보정 후 유의)')
         rows.append([lab, a, P2(pk(C43, fm)), b, P2(pk(C44, fm)), P2(ll), s, f'{LR(b, a, C44.N, C43.N):+.2f}', trend])
     TH['3.2'] = (f'표 3.2 1643년 초판과 1644년 증보판 본문의 핵심 개념어 빈도 비교 (Bonferroni {len(f17)}개 검정, LL ≥ {cb17:.2f})',
                  ['개념어', '1643 원빈도', '1643 /1,000어', '1644 본문 원빈도', '1644 본문 /1,000어', 'LL', '유의성', 'Log Ratio', '변화 양상'], rows)
@@ -419,7 +420,7 @@ def run():
                     ('judgement', 'judgement'), ('liberty', 'liberty'), ('free / freedom', 'free'), ('truth', 'truth'), ('reading', 'reading'), ('knowledge', 'knowledge'),
                     ('learning', 'learning'), ('book', 'book'), ('licence', 'licence')]:
         a, b = CED.f(fm), CAR.f(fm); ll = LL(a, b, CED.N, CAR.N); s = st4(ll)
-        ax = '유지' if not s else ('증보판 축' if a / CED.N > b / CAR.N else '아레오 축') + (' (약)' if ll < CFG['ll_thresholds']['**'] else '')
+        ax = '변화 미검출' if not s else ('증보판 축' if a / CED.N > b / CAR.N else '아레오 축') + (' (약)' if ll < CFG['ll_thresholds']['**'] else '')
         rows.append([lab, P2(pk(C43, fm)), P2(pk(CED, fm)), P2(pk(CAR, fm)), llstar(ll), ax])
     TH['4.2'] = ('표 4.2 증보판과 『아레오파기티카』의 개념 재구성 (1,000어당)', ['개념', '1643년 초판', '1644년 증보판 전체', '『아레오파기티카』', 'LL (1644 대 아레오)', '양상'], rows)
     # 표 4.3
@@ -446,10 +447,10 @@ def run():
                  [hubrows['truth'], hubrows['reason'], sumrows['truth'], sumrows['reason']])
     # 표 5.1 (+ 의미장 주)
     rows = []
-    for g, fms in [('후퇴 (심급 어휘)', ['nature', 'charity', 'reason', 'law']), ('빈도 지속 (원리 어휘)', ['conscience', 'judgement', 'liberty', 'authority']),
+    for g, fms in [('후퇴 (심급 어휘)', ['nature', 'charity', 'reason', 'law']), ('지속: 빈도 변화 미검출 (원리 어휘)', ['conscience', 'judgement', 'liberty', 'authority']),
                    ('상승: 1644년 관용론과 공통', ['truth']), ('상승: 『아레오파기티카』 고유', ['knowledge', 'reading', 'free'])]:
         for i, fm in enumerate(fms):
-            rows.append(['' if i else g, 'free / freedom' if fm == 'free' else fm, P2(pk(C43, fm)), P2(pk(CED, fm)), P2(pk(CAR, fm)), llstar(LL(CED.f(fm), CAR.f(fm), CED.N, CAR.N))])
+            rows.append(['' if i else g, 'free / freedom (상승 경향†)' if fm == 'free' else fm, P2(pk(C43, fm)), P2(pk(CED, fm)), P2(pk(CAR, fm)), llstar(LL(CED.f(fm), CAR.f(fm), CED.N, CAR.N))])
     TH['5.1'] = ('표 5.1 자유 담론 핵심 개념의 세 가지 운동 (1,000어당)', ['운동 유형', '개념', '1643년 초판', '1644년 증보판', '『아레오파기티카』', 'LL (1644 대 아레오)'], rows)
     rows = []
     for fm in ['sf_cognition', 'sf_liberty', 'sf_authority', 'relational']:
