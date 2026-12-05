@@ -1,5 +1,7 @@
 # Milton's Divorce Tracts and *Areopagitica*: Original-Spelling Corpus and Reproducible Analysis Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24857903.svg)](https://doi.org/10.5281/zenodo.24857903)
+
 This repository contains the original-spelling corpora, analysis code, and complete numerical output behind the doctoral dissertation
 
 > Kim Suyong (김수영). *An Intertextual Study of John Milton's* The Doctrine and Discipline of Divorce *and* Areopagitica*: The Reconfiguration of the Discourse of Liberty and Its Public Turn.* Ph.D. dissertation, Department of English Language and Literature, Yonsei University (submitted for February 2027).
@@ -55,7 +57,7 @@ All parameters live in `config/` (`settings.json`, `families.tsv` with 54 lemma-
 | `corpus/logs/` | correction, collation and verification logs |
 | `corpus/witness/` | Wikisource 1644 text, used only to verify the corpus |
 | `output/tables/` | 54 CSV tables; `TH_*.csv` reproduce dissertation tables cell by cell |
-| `output/figures/` | figures (SVG, PNG) |
+| `output/figures/` | figures (SVG) |
 | `expected/tables.sha256` | reference checksums of the reported results |
 
 Tables and comments in the scripts are written in Korean, the language of the dissertation; column names are self-explanatory and an English guide to every output file is in [docs/OUTPUTS.md](docs/OUTPUTS.md).
@@ -68,7 +70,9 @@ Generative AI was used openly in this project, and how it was used is documented
 
 Please cite both the dataset and the dissertation. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Kim, Suyong. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.0.0) [Data set and software]. Zenodo.
+> Kim, Suyong. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24857904
+
+All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.0.0 is the version used in the dissertation.
 
 ## License
 
