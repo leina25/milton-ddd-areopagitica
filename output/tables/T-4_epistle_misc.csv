@@ -1,0 +1,10 @@
+﻿서한 보조 지표
+지표,값
+custom–errour 공기(±5) 횟수,5
+custom–errour MI,5.96
+truth 10구간 분포,"[1, 2, 5, 0, 1, 0, 0, 0, 0, 1]"
+truth Juilland D,0.51
+truth+Parlament+reform 10구간 분포,"[2, 2, 6, 1, 3, 0, 1, 0, 2, 2]"
+세 어휘 합산 Juilland D,0.71
+"""Lords and Commons"" 출현 수 (1643 / 1644 본문 / 서한 / 아레오)",0 / 0 / 1 / 10
+LL 1644 본문 vs 아레오 (truth),43.48

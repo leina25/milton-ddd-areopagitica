@@ -1,0 +1,5 @@
+﻿"표 5.4 핵심 개념의 텍스트 내 평균 출현 위치 (0 = 서두, 1 = 말미)"
+텍스트,개념의 전개 순서 (평균 위치)
+『이혼의 교리와 규율』 1644년 본문,marriage (0.382) → reason (0.473) → charity (0.559) → conscience (0.599) → judgement (0.653)
+『이혼의 교리와 규율』 1644년 전체 (서한 포함),parlament (0.262) → truth (0.342) → custom (0.357) → marriage (0.421) → charity (0.467) → conscience (0.573)
+『아레오파기티카』,reading (0.332) → book (0.375) → judgement (0.412) → reason (0.460) → licence (0.509) → free (0.546) → liberty (0.614) → conscience (0.645) → truth (0.670) → custom (0.714)

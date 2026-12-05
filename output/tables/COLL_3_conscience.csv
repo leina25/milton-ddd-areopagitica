@@ -1,0 +1,21 @@
+﻿conscience의 공기어: 아레오파기티카 대 1644년 관용론 3편 (앞뒤 5어)
+"출현 수 AREO 10, TOL 263"
+공기어,AREO 공기 수,AREO 출현 100회당,TOL 공기 수,TOL 출현 100회당,LL,특징적인 쪽
+christian,2,20.0,1,0.4,9.48**,AREO
+free,2,20.0,3,1.1,6.72**,AREO
+sin,0,0.0,20,7.6,1.49,TOL
+cause,0,0.0,17,6.5,1.27,TOL
+god,0,0.0,17,6.5,1.27,TOL
+owne,0,0.0,17,6.5,1.27,TOL
+persecution,0,0.0,17,6.5,1.27,TOL
+men,0,0.0,16,6.1,1.19,TOL
+liberty,2,20.0,22,8.4,1.10,AREO
+persecuted,0,0.0,11,4.2,0.82,TOL
+according,1,10.0,9,3.4,0.78,AREO
+religion,0,0.0,10,3.8,0.75,TOL
+sake,0,0.0,9,3.4,0.67,TOL
+convinced,0,0.0,7,2.7,0.52,TOL
+faith,0,0.0,7,2.7,0.52,TOL
+
+AREO 상위 공기어,"free(2), christian(2), liberty(2), leaving(1), reading(1), lay(1), laid(1), scrupulously(1), durst(1), venture(1), himselfe(1), book(1)"
+TOL 상위 공기어,"liberty(22), sin(20), persecution(17), cause(17), god(17), owne(17), men(16), persecuted(11), religion(10), according(9), sake(9), convinced(7)"
