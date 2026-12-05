@@ -1,6 +1,6 @@
 {
  "token_regex": "[A-Za-zÆæ]+(?:['’][A-Za-zÆæ]+)*",
- "token_notes": "소문자화, ’→' 통일, 숫자·& 제외. 제목행과 'The End.' 제외.",
+ "token_notes": "소문자화, ’→' 통일, 숫자·& 제외. 제목행과 'The End.' 제외. 하이픈·띄어쓰기로 나뉜 Common-wealth / Common wealth / Common-weal은 한 낱말로 합쳐 센다(v1.3.0, token_normalize).",
  "per": 1000,
  "ll_thresholds": {
   "*": 3.84,
@@ -52,5 +52,11 @@
  },
  "segments": 10,
  "keyword_min_total": 5,
- "keyword_top": 10
+ "keyword_top": 10,
+ "token_normalize": [
+  [
+   "\\b([Cc])ommon(?:-\\s*|\\s+)(wealths?|weals?)\\b",
+   "\\1ommon\\2"
+  ]
+ ]
 }
