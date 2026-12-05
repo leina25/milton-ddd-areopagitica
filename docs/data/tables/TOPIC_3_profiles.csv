@@ -1,0 +1,11 @@
+﻿"개념 어휘 프로파일 유사도(15개 어휘군 1,000어당 빈도 벡터의 코사인)"
+비교,유사도
+AREO ↔ ED,0.32
+AREO ↔ TOL,0.48
+AREO ↔ WIL,0.38
+AREO ↔ ROB,0.48
+AREO ↔ WAL,0.67
+ED ↔ TOL,0.49
+WIL ↔ ROB,0.92
+WIL ↔ WAL,0.78
+ROB ↔ WAL,0.89
