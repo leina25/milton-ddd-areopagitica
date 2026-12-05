@@ -132,6 +132,36 @@ def main():
     for p in sorted(glob.glob(J('corpus', 'logs', '*'))):
         shutil.copy(p, os.path.join(OUT, 'logs', os.path.basename(p))); logs.append(os.path.basename(p))
     dump('outputs.json', {'tables': tables, 'figures': figs, 'logs': logs})
+
+    # ---------------------------------------------------------------- verification (AI-assisted collation, researcher approval)
+    def tsv_records(fn, key):
+        notes, recs = [], []
+        with open(J('corpus', 'logs', fn), encoding='utf-8') as f:
+            rows = list(csv.reader(f, delimiter='\t'))
+        head = rows[0]
+        for r in rows[1:]:
+            if not r or not any(x.strip() for x in r):
+                continue
+            if r[0].startswith('#'):
+                notes.append(r[0].lstrip('# ').strip()); continue
+            d = dict(zip(head, r)); d['_id'] = d[key]; recs.append(d)
+        return {'file': fn, 'columns': head, 'notes': notes, 'records': recs}
+    ver = {
+        'collation': tsv_records('DDD1644_image_collation_2026-11-28.tsv', 'record_id'),
+        'gaps': tsv_records('AREO1644_gap_verification_2026-11-30.tsv', 'id'),
+        'keying': tsv_records('AREO1644_keying_corrections.tsv', 'TCP_reading'),
+        'errata': tsv_records('DDD1644_BookII_errata_log_v2.tsv', 'record_id'),
+        'page_image': 'https://commons.wikimedia.org/w/thumb.php?f=The_Doctrine_and_Discipline_of_Divorce_-_Milton_(1644).djvu&page={p}&w=900',
+        'page_link': 'https://en.wikisource.org/wiki/Page:The_Doctrine_and_Discipline_of_Divorce_-_Milton_(1644).djvu/{p}',
+        'copy_1644': 'https://hdl.handle.net/2027/uc1.31175035188625',
+        'copy_areo': 'https://catalog.hathitrust.org/Record/100158354',
+    }
+    dump('verification.json', ver)
+    ap = J('verification', 'approvals.json')
+    shutil.copy(ap, os.path.join(OUT, 'approvals.json'))
+    # reproducibility: reference checksums
+    shutil.copy(J('expected', 'tables.sha256'), os.path.join(OUT, 'tables.sha256'))
+    print('verification records:', {k: len(v['records']) for k, v in ver.items() if isinstance(v, dict)})
     print('site data:', len(index), 'texts,', len(tables), 'tables,', len(figs), 'figures,', len(logs), 'logs')
 
 
