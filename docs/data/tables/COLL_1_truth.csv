@@ -1,0 +1,21 @@
+﻿truth의 공기어: 아레오파기티카 대 1644년 관용론 3편 (앞뒤 5어)
+"출현 수 AREO 46, TOL 188"
+공기어,AREO 공기 수,AREO 출현 100회당,TOL 공기 수,TOL 출현 100회당,LL,특징적인 쪽
+first,4,8.7,2,1.1,6.25*,AREO
+deare,0,0.0,13,6.9,5.69*,TOL
+farre,2,4.3,1,0.5,3.13,AREO
+free,2,4.3,1,0.5,3.13,AREO
+indeed,2,4.3,1,0.5,3.13,AREO
+christ,0,0.0,7,3.7,3.06,TOL
+convinced,0,0.0,7,3.7,3.06,TOL
+answer,0,0.0,6,3.2,2.63,TOL
+conscience,0,0.0,6,3.2,2.63,TOL
+found,0,0.0,6,3.2,2.63,TOL
+light,0,0.0,6,3.2,2.63,TOL
+word,0,0.0,6,3.2,2.63,TOL
+judgement,0,0.0,5,2.7,2.19,TOL
+profession,0,0.0,5,2.7,2.19,TOL
+way,0,0.0,5,2.7,2.19,TOL
+
+AREO 상위 공기어,"first(4), knowledge(3), better(2), learning(2), vertue(2), things(2), becomes(2), free(2), spok'n(2), farre(2), short(2), indeed(2)"
+TOL 상위 공기어,"deare(13), god(13), out(9), christ(7), convinced(7), knowledge(6), word(6), conscience(6), answer(6), light(6), found(6), way(5)"

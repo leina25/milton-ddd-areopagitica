@@ -1,0 +1,10 @@
+﻿"연어 (±5어, 기능어 제외, 공기빈도순)"
+개념어,코퍼스,노드 빈도,상위 연어(공기빈도),MI
+law (좁은 정의),1643 초판,182,"god(17), moses(16), judicial(8), divorce(7), made(7), nature(7)","god:0.6, moses:2.14, judicial:3.43, divorce:0.25, made:1.4, nature:0.85"
+law (좁은 정의),1644 본문,363,"god(28), moses(27), nature(12), divorce(11), man(11), sin(11)","god:0.5, moses:1.84, nature:0.86, divorce:-0.04, man:-0.42, sin:1.0"
+reason,1643 초판,56,"law(4), scripture(3), paul(3), st(3), nature(3)","law:-0.08, scripture:3.3, paul:2.88, st:2.42, nature:1.33"
+reason,1644 본문,84,"law(8), nature(5), men(4), prove(3), first(3), divorce(3)","law:-0.01, nature:1.71, men:1.55, prove:3.31, first:1.4, divorce:0.19"
+liberty,1643 초판,17,"christian(4), extreme(2), case(2), gave(2), prudence(2)","christian:4.32, extreme:6.02, case:5.02, gave:4.21, prudence:6.02"
+liberty,1644 본문,23,"christian(4), divorce(4), extreme(2), way(2), case(2), gave(2)","christian:4.01, divorce:2.48, extreme:5.3, way:4.21, case:4.98, gave:4.21"
+charity 계열,1643 초판,29,"god(3), supreme(2), rule(2), commission(2), end(2)","god:0.74, supreme:6.25, rule:3.79, commission:6.25, end:2.49"
+charity 계열,1644 본문,41,"god(3), end(3), matter(2), pure(2), supreme(2), rule(2)","god:0.43, end:2.41, matter:3.14, pure:3.14, supreme:6.46, rule:3.38"
