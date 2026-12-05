@@ -103,7 +103,7 @@ Please cite both the dataset and the dissertation. Citation metadata is in [CITA
 
 > Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.3) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24866283
 
-All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.3 is this version: it adds the four appendix tables listed above and changes no number in the earlier tables (https://doi.org/10.5281/zenodo.24866283). Version 1.3.2 (https://doi.org/10.5281/zenodo.24865833) is the version cited in the dissertation (website with revision tracking, verification record and reproducibility page; Common-wealth counting corrected).
+All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.3 is this version: it adds the four appendix tables listed above and changes no number in the earlier tables (https://doi.org/10.5281/zenodo.24866283). The version cited in the dissertation is Version 1.3.0 (https://doi.org/10.5281/zenodo.24863367); Versions 1.3.1–1.3.3 change no number reported there (label fixes, the four appendix tables, and the verification record).
 
 ## License
 

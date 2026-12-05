@@ -13,8 +13,11 @@ identifiers:
     value: 10.5281/zenodo.24866283
     description: Version 1.3.3 (four appendix tables added)
   - type: doi
+    value: 10.5281/zenodo.24863367
+    description: Version 1.3.0 (cited in the dissertation)
+  - type: doi
     value: 10.5281/zenodo.24865833
-    description: Version 1.3.2 (cited in the dissertation)
+    description: Version 1.3.2 (label fixes only)
 authors:
   - family-names: Kim
     given-names: Suyung
