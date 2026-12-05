@@ -12,10 +12,14 @@ def main():
     from transformers import AutoTokenizer, AutoModel
     tok = AutoTokenizer.from_pretrained('emanjavacas/MacBERTh'); mdl = AutoModel.from_pretrained('emanjavacas/MacBERTh').eval()
     CFG = json.load(open(J('config', 'settings.json'), encoding='utf-8')); TOK = re.compile(CFG['token_regex'])
+_NORM = [(re.compile(a), b) for a, b in CFG.get('token_normalize', [])]
+def _norm(t):
+    for r_, b_ in _NORM: t = r_.sub(b_, t)
+    return t
     FAM = {}
     for line in open(J('config', 'families.tsv'), encoding='utf-8').read().splitlines()[1:]:
         if line.strip(): k, l, rx, *_ = line.split('\t'); FAM[k] = re.compile(rx)
-    def words(fn): return TOK.findall(open(J('corpus', 'input', fn), encoding='utf-8').read())
+    def words(fn): return TOK.findall(_norm(open(J('corpus', 'input', fn), encoding='utf-8').read()))
     C = {'ED': words('DDD1644_epistle.txt') + words('DDD1644_BookI.txt') + words('DDD1644_BookII.txt'), 'AREO': words('AREO1644.txt')}
     def vecs(ws, fam):
         out = []

@@ -13,7 +13,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda *a: os.path.join(ROOT, *a)
 CFG = json.load(open(J('config', 'settings.json'), encoding='utf-8'))
 TOK = re.compile(CFG['token_regex']); SEP = '=' * 70
-def tk(t): return [w.lower().replace('’', "'") for w in TOK.findall(t)]
+_NORM = [(re.compile(a), b) for a, b in CFG.get('token_normalize', [])]
+def _norm(t):
+    for r_, b_ in _NORM: t = r_.sub(b_, t)
+    return t
+def tk(t): return [w.lower().replace('’', "'") for w in TOK.findall(_norm(t))]
 def rd(p): return open(p, encoding='utf-8').read()
 DART = {'DARTMOUTH_DDD1644_epistle.txt': 'parliament', 'DARTMOUTH_DDD1644_BookI.txt': 'book_1', 'DARTMOUTH_DDD1644_BookII.txt': 'book_2'}
 def fetch_dartmouth(fn):

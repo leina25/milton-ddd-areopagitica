@@ -27,6 +27,10 @@ J = lambda *a: os.path.join(ROOT, *a)
 SEP = '=' * 70
 CFG = json.load(open(J('config', 'settings.json'), encoding='utf-8'))
 TOK = re.compile(CFG['token_regex'])
+_NORM = [(re.compile(a), b) for a, b in CFG.get('token_normalize', [])]
+def _norm(t):
+    for r_, b_ in _NORM: t = r_.sub(b_, t)
+    return t
 PER = CFG['per']
 
 # ---------------------------------------------------------------- 1. 준비
@@ -51,7 +55,7 @@ def prepare():
     return out, same
 
 def tokens(text):
-    return [w.lower().replace('’', "'") for w in TOK.findall(text)]
+    return [w.lower().replace('’', "'") for w in TOK.findall(_norm(text))]
 
 # ---------------------------------------------------------------- 2. 토큰화·표제어군
 def load_families():

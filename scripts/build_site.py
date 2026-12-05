@@ -15,10 +15,14 @@ OUT = J('docs', 'data')
 SEP = '=' * 70
 CFG = json.load(open(J('config', 'settings.json'), encoding='utf-8'))
 TOK = re.compile(CFG['token_regex'])
+_NORM = [(re.compile(a), b) for a, b in CFG.get('token_normalize', [])]
+def _norm(t):
+    for r_, b_ in _NORM: t = r_.sub(b_, t)
+    return t
 
 
 def rd(p): return open(p, encoding='utf-8').read()
-def tokens(t): return [w.lower().replace('\u2019', "'") for w in TOK.findall(t)]
+def tokens(t): return [w.lower().replace('\u2019', "'") for w in TOK.findall(_norm(t))]
 def body_after_sep(p):
     t = rd(p)
     head, _, body = t.partition(SEP)

@@ -8,7 +8,11 @@
 import os, re, csv, json, math
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); J = lambda *a: os.path.join(ROOT, *a)
 CFG = json.load(open(J('config', 'settings.json'), encoding='utf-8')); TOK = re.compile(CFG['token_regex']); SEP = '=' * 70
-def tokens(t): return [w.lower().replace('\u2019', "'") for w in TOK.findall(t)]
+_NORM = [(re.compile(a), b) for a, b in CFG.get('token_normalize', [])]
+def _norm(t):
+    for r_, b_ in _NORM: t = r_.sub(b_, t)
+    return t
+def tokens(t): return [w.lower().replace('\u2019', "'") for w in TOK.findall(_norm(t))]
 def rd(p): return open(p, encoding='utf-8').read()
 FAM = {}
 for line in rd(J('config', 'families.tsv')).splitlines()[1:]:
