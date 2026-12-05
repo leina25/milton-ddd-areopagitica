@@ -67,3 +67,14 @@ code{background:#f1eee8;padding:1px 4px;border-radius:3px}
 footer{text-align:center;font:13px system-ui,sans-serif;color:var(--muted);padding:30px}
 .stars{color:var(--accent);font-weight:bold}
 @media (max-width:760px){.pair .cols,.split{grid-template-columns:1fr}.kwic div{grid-template-columns:1fr}.kwic .l{direction:ltr;text-align:left}}
+
+.proto li{margin:4px 0}
+.split.wide{grid-template-columns:420px 1fr}
+.vrow{display:grid;grid-template-columns:62px 1fr 74px;gap:6px;padding:6px 10px;border-bottom:1px solid #f0f0f0;cursor:pointer;font:13px/1.35 system-ui,sans-serif}
+.vrow:hover,.vrow.on{background:#f6efe9}
+.vrow .rd{font-family:Georgia,serif}
+.st{font:11px system-ui,sans-serif;padding:1px 6px;border-radius:4px;text-align:center;height:fit-content}
+.st.approved{background:var(--v)}.st.revised{background:var(--p)}.st.pending{background:#eceff1;color:#555}
+.pgimg{width:100%;border:1px solid var(--line);border-radius:6px;background:#fff}
+.bar{display:inline-block;height:10px;background:var(--accent2);vertical-align:middle;border-radius:2px}
+.bar.n{background:#c0504d}

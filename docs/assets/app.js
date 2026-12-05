@@ -27,7 +27,7 @@ const LR = (a, b, n1, n2) => Math.log2(((a || .5) / n1) / ((b || .5) / n2));
 const stars = x => x >= 15.13 ? '****' : x >= 10.83 ? '***' : x >= 6.63 ? '**' : x >= 3.84 ? '*' : '';
 
 // ---------------------------------------------------------------- routing
-const VIEWS = ['home', 'read', 'compare', 'search', 'freq', 'tables', 'logs', 'cite'];
+const VIEWS = ['home', 'read', 'compare', 'search', 'freq', 'tables', 'verify', 'repro', 'logs', 'cite'];
 const inited = {};
 function route() {
   const v = (location.hash || '#home').slice(1).split('/')[0];
@@ -90,6 +90,13 @@ INIT.compare = async () => {
   $('#cmp-list').textContent = 'Loading…';
   const [t43, t44] = [await text('DDD1643'), await text('DDD1644_body')];
   ALIGN = await getJSON('data/alignment.json'); const A = ALIGN.thresholds;
+  { // overview: where did Milton add new material?
+    const groups = {};
+    t44.units.forEach((u, i) => { const g = `Book ${u.b} · ${u.c}`; groups[g] = groups[g] || { n: 0, nw: 0, b: u.b }; groups[g].n++; if (ALIGN.a44[i][1] < A.new_max) groups[g].nw++; });
+    const kept = ALIGN.a43.filter(x => x[1] >= A.correspond_min).length;
+    const rows = Object.entries(groups).map(([g, v]) => `<tr><td>${esc(g)}</td><td class="num">${v.n}</td><td class="num">${v.nw}</td><td><span class="bar n" style="width:${Math.round(v.nw / v.n * 160)}px"></span> ${Math.round(v.nw / v.n * 100)}%</td></tr>`).join('');
+    $('#cmp-overview').innerHTML = `<p class="meta">The 1644 edition keeps almost all of 1643 (${kept} of ${t43.units.length} first-edition sentences have a corresponding sentence) and adds new argument, concentrated in Book II. Official figures: dissertation table 3.5 (95.3% of 1643 sentences preserved; 44.9% of 1644 sentences new; Book I 27.9%, Book II 52.6%). Below: share of new sentences (cos &lt; ${A.new_max}) by chapter.</p><details><summary class="meta">Show by chapter</summary><table><tr><th>Book · chapter</th><th>Sentences</th><th>New</th><th>Share new</th></tr>${rows}</table></details>`;
+  }
   let page = 0;
   const render = () => {
     const dir = $('#cmp-dir').value, k = $('#cmp-class').value, bk = $('#cmp-book').value, q = $('#cmp-q').value.trim().toLowerCase();
@@ -204,6 +211,53 @@ INIT.logs = async () => {
   };
   ul.querySelectorAll('li').forEach(li => li.onclick = () => show(+li.dataset.i));
   show(OUTS.logs.findIndex(f => f.startsWith('DDD1644_image')));
+};
+
+// ---------------------------------------------------------------- verification
+let VER = null, APPR = null;
+const LSKEY = 'milton-approvals-v1';
+function localAppr() { try { return JSON.parse(localStorage.getItem(LSKEY) || '{}'); } catch (e) { return {}; } }
+function status(key) { const l = $('#ver-review').checked ? localAppr()[key] : null; return (l || APPR.records[key] || { status: 'pending' }); }
+INIT.verify = async () => {
+  VER = await getJSON('data/verification.json'); APPR = await getJSON('data/approvals.json');
+  const notes = VER.collation.notes.map(n => `<li>${esc(n)}</li>`).join('');
+  $('#ver-notes').innerHTML = `<p><b>Coverage and policy (from the log):</b></p><ul>${notes}</ul>`;
+  const summary = () => {
+    const out = ['collation', 'gaps', 'keying', 'errata'].map(k => { const rs = VER[k].records; const c = { approved: 0, revised: 0, pending: 0 }; rs.forEach(r => c[status(k + ':' + r._id).status]++); return `<tr><td>${esc(VER[k].file)}</td><td class="num">${rs.length}</td><td class="num">${c.approved}</td><td class="num">${c.revised}</td><td class="num">${c.pending}</td></tr>`; }).join('');
+    $('#ver-summary').innerHTML = `<table><tr><th>Log</th><th>Records</th><th>Approved</th><th>Revised</th><th>Pending approval</th></tr>${out}</table>`;
+  };
+  const kcols = { collation: ['previous_corpus_reading', 'image_reading(corpus now)'], gaps: ['TCP gap (A50883)', 'reading in University of California copy'], keying: ['TCP_reading', 'corrected'], errata: ['original_reading', 'corrected_or_retained_reading'] };
+  let cur = null;
+  const list = () => {
+    const lg = $('#ver-log').value, part = $('#ver-part').value, stf = $('#ver-status').value, [a, b] = kcols[lg];
+    const rs = VER[lg].records.filter(r => (!part || r.part === part) && (!stf || status(lg + ':' + r._id).status === stf));
+    $('#ver-list').innerHTML = rs.map(r => { const st = status(lg + ':' + r._id).status; return `<div class="vrow" data-id="${esc(r._id)}"><span>${esc(lg === 'keying' ? '' : r._id)}</span><span class="rd">${esc(r[a] || '')} → <b>${esc(r[b] || '')}</b><br><small class="meta">${esc([r.part, r.printed_page || r['location (printed page, line)'] || r.printed_location, r.type || r.basis || ''].filter(Boolean).join(' · ').slice(0, 90))}</small></span><span class="st ${st}">${st}</span></div>`; }).join('') || '<p class="meta" style="padding:10px">No records.</p>';
+    $('#ver-list').querySelectorAll('.vrow').forEach(el => el.onclick = () => show(lg, el.dataset.id));
+  };
+  const show = (lg, id) => {
+    cur = { lg, id }; const r = VER[lg].records.find(x => x._id === id), key = lg + ':' + id, st = status(key);
+    $('#ver-list').querySelectorAll('.vrow').forEach(el => el.classList.toggle('on', el.dataset.id === id));
+    const fields = VER[lg].columns.map(c => `<tr><th>${esc(c)}</th><td>${esc(r[c] || '')}</td></tr>`).join('');
+    const pg = r['scan_page(djvu)'];
+    const img = pg ? `<p class="meta">Page image: University of California copy, djvu page ${esc(pg)} (public domain, via Wikimedia Commons). <a href="${VER.page_link.replace('{p}', pg)}" target="_blank">Open page with transcription</a> · <a href="${VER.copy_1644}" target="_blank">HathiTrust copy</a></p><img class="pgimg" loading="lazy" src="${VER.page_image.replace('{p}', pg)}" alt="page ${esc(pg)}">` : (lg === 'gaps' || lg === 'keying' ? `<p class="meta">Source copy: <a href="${VER.copy_areo}" target="_blank">University of California copy (HathiTrust)</a>; EEBO (Thomason) images for keying checks.</p>` : '');
+    const rev = $('#ver-review').checked ? `<div class="controls"><button class="btn" id="ap-ok">Approve</button><button class="btn" id="ap-rev" style="background:#9a6b12">Needs revision</button><input id="ap-note" placeholder="note (optional)" value="${esc(st.note || '')}"></div>` : '';
+    $('#ver-view').innerHTML = `<h2 style="margin-top:0">${esc(lg === 'keying' ? r._id + ' → ' + r.corrected : id)} <span class="st ${st.status}">${st.status}${st.date ? ' · ' + esc(st.date) : ''}</span></h2>${rev}<table>${fields}</table>${img}`;
+    if (rev) {
+      const save = s2 => { const L = localAppr(); L[key] = { status: s2, date: new Date().toISOString().slice(0, 10), note: $('#ap-note').value }; localStorage.setItem(LSKEY, JSON.stringify(L)); summary(); list(); show(lg, id); };
+      $('#ap-ok').onclick = () => save('approved'); $('#ap-rev').onclick = () => save('revised');
+    }
+  };
+  $('#ver-review').onchange = () => { $('#ver-export').style.display = $('#ver-review').checked ? '' : 'none'; summary(); list(); if (cur) show(cur.lg, cur.id); };
+  $('#ver-export').onclick = () => {
+    const merged = { _about: APPR._about, records: Object.assign({}, APPR.records, localAppr()) };
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(merged, null, 1)], { type: 'application/json' })); a.download = 'approvals.json'; a.click();
+  };
+  ['#ver-log', '#ver-part', '#ver-status'].forEach(x => $(x).onchange = () => { $('#ver-part').disabled = $('#ver-log').value !== 'collation'; list(); });
+  summary(); list();
+};
+INIT.repro = async () => {
+  const s = await (await fetch('data/tables.sha256')).text();
+  $('#repro-sums').innerHTML = `<table><tr><th>Table</th><th>SHA-256</th></tr>${s.trim().split('\n').map(l => { const [h, f] = l.split(/\s+/); return `<tr><td>${esc(f)}</td><td><code>${esc(h)}</code></td></tr>`; }).join('')}</table>`;
 };
 
 // ---------------------------------------------------------------- start
