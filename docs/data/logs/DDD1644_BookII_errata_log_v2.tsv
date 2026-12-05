@@ -1,0 +1,13 @@
+record_id	printed_location	original_reading	corrected_or_retained_reading	corpus_action	scope_note
+E001	p. 15, l. 8	globy sea	glassy sea	Not applicable	Book I only.
+E002	p. 32, l. 6	or	nor	Integrated as 'ordination nor induction'	Book II, Chapter I.
+E003	p. 39, l. 32	give	find	Integrated as 'could yet find reasons'	Book II, Chapter III.
+E004	p. 39, l. 34	will	freewill	Integrated as 'mans own freewill self corrupted'	Book II, Chapter III.
+E005	p. 39, l. 38	acquits	he acquitts	Integrated as 'cheerfulnes he acquitts'	Book II, Chapter III.
+E006	p. 51, l. 26	mariage, for	mariage for	Comma removed in the corpus	Book II, Chapter IX.
+R001	Chapter IX	first of Matthew	fifth of Matthew	Facsimile-linked correction integrated	Corrects the biblical chapter reference; logged as a manual transcription correction.
+R002	Chapter XIV page transition	halhal'd	hal'd	Duplicated catchword removed	Catchword duplication created an impossible lexical form.
+R003	Chapter XX page transition	hunderhunder'd	hunder'd	Duplicated catchword removed	Catchword duplication created an impossible lexical form.
+U001	Chapter XX	al elective	al elective	Reverted 2026-11-28 to printed reading	The 2026-09-05 emendation to 'all' is withdrawn: the 1644 page image (UC copy, djvu p. 86) reads 'al elective'. See DDD1644_image_collation_2026-11-28.tsv I030.
+U002	Chapter IV	so may absurdities	so many absurdities	Emended 2026-11-28 from page image	The 1644 page image (UC copy, djvu p. 56) reads 'so many absurdities'; Dartmouth and Wikisource both read 'so may'. See DDD1644_image_collation_2026-11-28.tsv I033.
+R004	Chapter XXI	l0th of his Ethicks	10th of his Ethicks	Emended 2026-09-05	Lowercase L + zero is an OCR/keying artefact for the numeral 10; passage not in 1643.
