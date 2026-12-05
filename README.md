@@ -1,7 +1,5 @@
 # Milton's Divorce Tracts and *Areopagitica*: Original-Spelling Corpus and Reproducible Analysis Pipeline
 
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI.svg)](https://doi.org/ZENODO_DOI)
-
 This repository contains the original-spelling corpora, analysis code, and complete numerical output behind the doctoral dissertation
 
 > Kim Suyong (김수영). *An Intertextual Study of John Milton's* The Doctrine and Discipline of Divorce *and* Areopagitica*: The Reconfiguration of the Discourse of Liberty and Its Public Turn.* Ph.D. dissertation, Department of English Language and Literature, Yonsei University (submitted for February 2027).
@@ -70,7 +68,7 @@ Generative AI was used openly in this project, and how it was used is documented
 
 Please cite both the dataset and the dissertation. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Kim, Suyong. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/ZENODO_DOI
+> Kim, Suyong. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.0.0) [Data set and software]. Zenodo.
 
 ## License
 
