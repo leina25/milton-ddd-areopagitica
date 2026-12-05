@@ -12,6 +12,19 @@ It is, to our knowledge, the first openly available, edition-separated original-
 
 Browse the texts, track Milton's revision from 1643 to 1644 sentence by sentence, search the concordance, compute frequencies and keyness, inspect every AI-assisted reading next to its page image with its approval status, check reproducibility, and view every result table and editorial log at **https://leina25.github.io/milton-ddd-areopagitica/** (no installation needed). The site is built from this repository by `python scripts/build_site.py`.
 
+## Changes in v1.3.3
+
+Four appendix tables added. No number in the existing tables changed, and the corpus is untouched.
+
+| Table | Content | Cited in the dissertation |
+|---|---|---|
+| `S1-2b` | Word-form keyness, DDD43 vs BODY, function words and one-letter forms kept (`keyword_mode: "form_all"` in `config/settings.json`) | 3.3.2, 6.2 (`wee` 33.9 … `himselfe` 15.3) |
+| `S2-3b` | Word-form keyness, EP vs BODY, same mode | 3.3.5 and the note to table 3.6 (`yee` 34.0 … `my` 17.2) |
+| `S1-2c` | Top 15 collocates of *law* and *reason* by edition and in AREO, ties at the fifteenth frequency included; AREO rows from two co-occurrences up | 3.3.3, 3.3.7 and the note to table 3.4 (`judiciall` 7, `giver` 6, `morall` 3); 2.3, 4.2.2 (`kills` 4, MI 6.23; `image` 2; `freedom` 2) |
+| `S2-5b` | Concept co-occurrence network (±10) for the *liberty* and *free* hubs in DDD43, BODY and AREO | the note to table 4.7 (*liberty–free* 4) |
+
+The reference file now lists 56 result tables (58 CSV files including the two witness tables). The note in `S0_corpus` now reads “35 keying places checked (31 corrected, 4 printed forms kept)”, matching section 1.4, and this page no longer reports 34 compositorial errors (30 were corrected; the log holds 34 rows).
+
 ## Changes in v1.3.2
 
 Label only: TH_5.1 group label "빈도 변화 미검출 (원리 어휘)" (the word 지속 is reserved for the relation type in the dissertation). No numbers changed.
@@ -31,7 +44,7 @@ python reproduce.py
 ```
 
 - Python 3.8 or later, standard library only (optional: `openpyxl` for `output/results.xlsx`).
-- The script runs the five analysis steps and compares all 52 result tables with `expected/tables.sha256`.
+- The script runs the five analysis steps and compares all 56 result tables with `expected/tables.sha256`.
 - `PASS` means you obtained exactly the numbers reported in the dissertation. Verified on Windows 11 / Python 3.13.12 (2026-12-05) and in-browser Python 3.12 (Pyodide).
 - `python reproduce.py --witness` additionally compares the 1644 text with the Dartmouth and Wikisource witnesses (downloads the Dartmouth pages; internet required).
 
@@ -47,7 +60,7 @@ python reproduce.py
 | Control: epistles to Parliament in *The Judgement of Martin Bucer* (1644) and *Tetrachordon* (1645) | `corpus/control/` | | EEBO-TCP A69646, A89158 |
 | Topic control: Williams, *The Bloudy Tenent*; Robinson, *Liberty of Conscience*; Walwyn, *The Compassionate Samaritane* (all 1644) | `corpus/topic_control/` | | EEBO-TCP A66445, A91883, A97096 |
 
-Spelling is not modernised. Every editorial decision is logged in `corpus/logs/` (161 readings corrected against the page images, 34 compositorial errors recorded, TCP keying corrections, gap verification). File checksums are in `corpus/MANIFEST.tsv`. Full provenance and rights: [DATA_SOURCES.md](DATA_SOURCES.md).
+Spelling is not modernised. Every editorial decision is logged in `corpus/logs/` (161 readings corrected against the page images, 30 compositorial errors corrected, TCP keying corrections, gap verification). File checksums are in `corpus/MANIFEST.tsv`. Full provenance and rights: [DATA_SOURCES.md](DATA_SOURCES.md).
 
 ## Methods implemented
 
@@ -74,7 +87,7 @@ All parameters live in `config/` (`settings.json`, `families.tsv` with 54 lemma-
 | `corpus/sentences/` | sentence segmentation |
 | `corpus/logs/` | correction, collation and verification logs |
 | `corpus/witness/` | Wikisource 1644 text, used only to verify the corpus |
-| `output/tables/` | 54 CSV tables; `TH_*.csv` reproduce dissertation tables cell by cell |
+| `output/tables/` | 58 CSV tables; `TH_*.csv` reproduce dissertation tables cell by cell |
 | `output/figures/` | figures (SVG) |
 | `expected/tables.sha256` | reference checksums of the reported results |
 
@@ -90,7 +103,7 @@ Please cite both the dataset and the dissertation. Citation metadata is in [CITA
 
 > Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.2) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24865833
 
-All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.2 is the version cited in the dissertation (website with revision tracking, verification record and reproducibility page; Common-wealth counting corrected).
+All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.2 is the version cited in the dissertation (website with revision tracking, verification record and reproducibility page; Common-wealth counting corrected). Version 1.3.3 adds the four appendix tables listed above and changes no number in the earlier tables.
 
 ## License
 
