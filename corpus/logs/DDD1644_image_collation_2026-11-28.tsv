@@ -1,0 +1,201 @@
+record_id	part	scan_page(djvu)	printed_page	previous_corpus_reading	image_reading(corpus now)	Dartmouth	Wikisource	type
+I001	epistle	13	A3v	whereof	wherof	wherof	wherof	spelling
+I002	epistle	9	A2	sworn visage	swoln visage	sworn	swoln?	word
+I003	epistle	9	A2	she accorporat	shee accorporat	she		spelling
+I004	epistle	10	A2v	free soul	free soule	soul		spelling
+I005	epistle	11	A3	debaucheries	debausheries	debaucheries		spelling
+I006	epistle	11	A3	by the savour	by the favour	savour		word (long-s misreading)
+I007	epistle	12	A3v	first know himself perfectly	first himself know perfectly	know himself		word order
+I008	epistle	12	A3v	where it lest ought	where it left ought	lest		word (long-s misreading)
+I009	epistle	12	A3v	meanacing	menacing	meanacing		spelling
+I010	epistle	12	A3v	contentments	contentment	contentments		word
+I011	epistle	13	A4	dispences	dispenses	dispences		spelling
+I012	epistle	13	A4	less attempted	lesse attempted	less		spelling
+I013	epistle	13	A4	Winifrede	Winifride	Winifrede		spelling
+I014	Book I	30	16	fulfilling	fullfilling	fulfilling	fulfilling	spelling
+I015	Book I	30	16	himselfe	himself	himselfe	himselfe	spelling
+I016	Book I	30	16	teares	tears	teares	teares	spelling
+I017	Book I	30	16	foundation of his inmost	foundations of his inmost	foundation	foundation	word
+I018	Book I	30	16	brok'n	broken	brok'n	brok'n	spelling
+I019	Book I	30	16	grief	griefe	grief	grief	spelling
+I020	Book I	40	26	against anothers life	against the others life	anothers	anothers	word
+I021	Book I	40	26	the other defiles	the other but defiles it	defiles	defiles	word (omission)
+I022	Book I	40	26	preservation	peservation	preservation	preservation	misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+I023	Book II	52	38	contrary	cantrary	contrary	cantrary	misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+I024	Book II	53	39	his freewill	his free will	free will	free will	word division
+I025	Book II	56	42	He is faithful	He is faithfull	faithful	faithfull	spelling
+I026	Book II	63	49	mans loneliness	mans lonelines	loneliness	lonelines	spelling
+I027	Book II	69	55	economical	econimical	economical	econimical	spelling
+I028	Book II	81	67	heaves sake	heavns sake	heaves	heavns	word
+I029	Book II	82	68	Chaldaean	Chaldean	Chaldaean	Chaldean	spelling
+I030	Book II	86	72	all elective	al elective	al	al	spelling (reverses U001)
+I031	Book II	87	73	our selves	seves	selves	seves	misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+I032	Book II	92	78	Pontificall	Pontificiall	pontificall	Pontificial	spelling
+I033	Book II	56	42	so may absurdities	so many absurdities	so may	so may	word
+I034	Book II	56	42	ought rest himself	ought rest himselfe	himself	himself	spelling
+I035	Book I	15		and to restraine what power	and to restrain what power			spelling
+I036	Book I	15		hath to worke us woe	hath to work us woe			spelling
+I037	Book I	15		have a minde large enough	have a mind large enough			spelling
+I038	Book I	16		against the evil of solitary	against the evill of solitary			spelling
+I039	Book I	16		let them finde themselves	let them find themselves			spelling
+I040	Book I	17		wherin the Canon is inflexible	wherein the Canon is inflexible			spelling
+I041	Book I	18		This therfore shall be the task	This therefore shall be the task			spelling
+I042	Book I	19		liberty and relief to all	liberty and reliefe to all			spelling
+I043	Book I	21		or any real nakednes	or any reall nakednes			spelling
+I044	Book I	22		satisfaction of the minde is	satisfaction of the mind is			spelling
+I045	Book I	22		that where the minde and person	that where the mind and person			spelling
+I046	Book I	22		then when the minde hangs	then when the mind hangs			spelling
+I047	Book I	22		trouble and paine of losse	trouble and pain of losse			spelling
+I048	Book I	23		dejection of minde	dejection of mind			spelling
+I049	Book I	24		grievance of a minde unreasonably	grievance of a mind unreasonably			spelling
+I050	Book I	26		wherof who misses	whereof who misses			spelling
+I051	Book I	26		the most unmeetest and unsutable	the unmeetest and most unsutable			order
+I052	Book I	26		is well enough appeas	is well anough appeas			spelling
+I053	Book I	26		would joyfully give away	would jollily give away			word
+I054	Book I	27		honours the married life	honours the maried life			spelling
+I055	Book I	27		obtain'd therein by constant	obtain'd herein by constant			word
+I056	Book I	28		therefore when human frailty	therfore when human frailty			spelling
+I057	Book I	29		where we find it impossible	where we finde it impossible			spelling
+I058	Book I	29		will not joyne; adding	will not joyn; adding			spelling
+I059	Book I	29		plain anough in generall	plain enough in generall			spelling
+I060	Book I	31		a parallel argument	a parallell argument			spelling
+I061	Book I	31		lest he should alienate	lest she should alienate			word
+I062	Book I	31		which is the doctrine of devils	which is a doctrine of devils			word
+I063	Book I	32		wherein the distinction of clean	wherin the distinction of clean			spelling
+I064	Book I	32		Therefore saith the Apostle	Therfore saith the Apostle			spelling
+I065	Book I	32		Therefore saith S. Paul, What	Therfore saith S. Paul, What			spelling
+I066	Book I	32		Wherfore come out from	Wherefore come out from			spelling
+I067	Book I	33		a father or a brother	a father or brother			omission
+I068	Book I	34		God himself dis-joyns	God himselfe dis-joyns			spelling
+I069	Book I	35		to forbear departure	to forbeare departure			spelling
+I070	Book I	36		to expresse himself to Christian	to expresse himselfe to Christian			spelling
+I071	Book I	36		note of mutuall complacencie	note of mutual complacencie			spelling
+I072	Book I	36		if therfore seducement	if therefore seducement			spelling
+I073	Book I	36		If therefore the conceived	If therfore the conceived			spelling
+I074	Book I	37		serve these two masters	serve those two masters			word
+I075	Book I	38		to compell impossibly	to compel impossibly			spelling
+I076	Book I	39		each ones allotted Genius	each ones alotted Genius			spelling
+I077	Book I	39		the noysomness or	the noysomnesse or			spelling
+I078	Book I	39		infuse it self into all	infuse it selfe into all			spelling
+I079	Book I	41		will and authority of her	will and authoritie of her			spelling
+I080	Book I	41		defective in body, yet are	defective in body are yet			order
+I081	Book I	41		destitut of all other	destitute of all other			spelling
+I082	Book I	41		other mariageable gifts	other mariagable gifts			spelling
+I083	Book I	41		to immure and shut up together	to shut up and immure together			order
+I084	Book I	42		counsels wisedom and	counsels wisedome and			spelling
+I085	Book I	42		hath been evidenc't	hath bin evidenc't			spelling
+I086	Book I	42		the second and first Table	the second and the first Table			omission
+I087	Book I	42		Next, Whereas they cite	Next, wheras they cite			spelling
+I088	Book I	43		pleas'd with vast unmeetnesse	pleas'd with any vast unmeetnesse			omission
+I089	Book I	43		all those souls perishing	all those soules perishing			spelling
+I090	Book I	43		and give such adamantine	and give it such adamantine			omission
+I091	Book I	44		Antinomianism, and other fanatick	Antinomianism, other fanatick			addition
+I092	Book I	44		addicted to Religion	addicted to a zeal of Religion			omission
+I093	Book I	44		it may be come with	it may come with			addition
+I094	Book I	44		hating to hear of	hating to heare of			spelling
+I095	Book I	44		literall wisedom of equity	literall wisedome of enquiry			word
+I096	Book I	45		who were they dissevered, would	who were they dissever'd, would			spelling
+I097	Book I	45		Position undertaken hath	Position undertak'n hath			spelling
+I098	Book II	52		then in other Arts (although it be no lesse firm in the precepts of Philosophy) that a thing unlawfull can for no good whatsoever be done, much lesse allow'd by a positive law.	then in other Arts; (that a thing unlawfull can for no good whatsoever be done, much lesse allow'd by a positive law (although it be no lesse firm in the precepts of Philosophy.)			order
+I099	Book II	53		more beneath, is discussing	more beneath, in discussing			word
+I100	Book II	54		they thought not a punishing	they thought had not a punishing			omission
+I101	Book II	55		in it self injust	in it selfe injust			spelling
+I102	Book II	55		louder than any reproof	louder then any reproof			spelling
+I103	Book II	56		Therfore Abraham	Therefore Abraham			spelling
+I104	Book II	57		statute rather than a	statute rather then a			spelling
+I105	Book II	59		a substantial impurenesse	a substantiall impurenesse			spelling
+I106	Book II	59		gently dealt with than the Jew	gently dealt with then the Jew			spelling
+I107	Book II	59		with express charges	with expresse charges			spelling
+I108	Book II	63		found an help meet for man	found a help meet for man			word
+I109	Book II	64		dismissing of such	dismissing such			addition
+I110	Book II	64		what could Plato have	what would Plato have			word
+I111	Book II	64		works of God under heaven	works of God (or under heaven.)			omission
+I112	Book II	65		All men, said he	All men, saith he			word
+I113	Book II	65		as a cordial and	as a cordiall and			spelling
+I114	Book II	66		but onely mariage ruins	but onely marriage ruins			spelling
+I115	Book II	66		yet coming to	yet comming to			spelling
+I116	Book II	67		giv'n to us to expect	giv'n us to expect			addition
+I117	Book II	68		approve in their duty	approve in the duty			word
+I118	Book II	68		tumulting ev'n to the fear	tumulting unto the fear			word
+I119	Book II	68		If therfore Pilat	If therefore Pilat			spelling
+I120	Book II	68		in the practice of a foul	in the practise of a foul			spelling
+I121	Book II	68		our strength of all that lost	our strength all that lost			addition
+I122	Book II	69		Nay rather not abrogated	Nay rather abrogated			addition
+I123	Book II	70		conscience, and must not be	conscience, must not be			addition
+I124	Book II	70		this connivance of Moses	this connivence of Moses			spelling
+I125	Book II	71		divorce pass ever	divorce passe ever			spelling
+I126	Book II	73		give out subtle and sly	give out suttle and sly			spelling
+I127	Book II	74		a huddled exposition	a huddl'd exposition			spelling
+I128	Book II	74		lesse mindful of the	lesse mindfull of the			spelling
+I129	Book II	76		But he that should be here	But that he should be here			order
+I130	Book II	77		what respect he hath	what respect hee hath			spelling
+I131	Book II	77		something distastfull	something distastful			spelling
+I132	Book II	77		injuries hath made unfit	injuries have made unfit			word
+I133	Book II	78		And that is frequent	And that it is frequent			omission
+I134	Book II	79		can justify a divorce	can justifie a divorce			spelling
+I135	Book II	79		I prove by no lesse	I prove also by no lesse			omission
+I136	Book II	80		intent of mariage is	intent of marriage is			spelling
+I137	Book II	80		but the other being	but that other being			word
+I138	Book II	80		and unremitting sorrow	and an unremitting sorrow			omission
+I139	Book II	80		word of a God	word of God			addition
+I140	Book II	80		who hath taught ye	who hath taught you			word
+I141	Book II	81		Nevertheless as I find	Neverthelesse as I find			spelling
+I142	Book II	81		open suspicion of	open suspition of			spelling
+I143	Book II	82		bee called adultery	bee call'd adultery			spelling
+I144	Book II	82		neglect his triall	neglect this triall			word
+I145	Book II	84		the Rhetorician phrases	the Rhetoritian phrases			spelling
+I146	Book II	84		in the Gospel; by	in the Gospell; by			spelling
+I147	Book II	84		somthing less then	somthing lesse then			spelling
+I148	Book II	84		by mix-yoking	by mis-yoking			word
+I149	Book II	84		els of mariage left	els of marriage left			spelling
+I150	Book II	84		sacred ordinances of his	sacred ordinance of his			word
+I151	Book II	85		wherby we endeavour	wherby wee endeavour			spelling
+I152	Book II	85		hymne of S. Paul	hymne of St. Paul			spelling
+I153	Book II	85		no every days work	no every dayes work			spelling
+I154	Book II	88		and arbitrament of divorce	and arbitrement of divorce			spelling
+I155	Book II	90		wedded half a yeare	wedded halfe a yeare			spelling
+I156	Book II	90		therin above himselfe	therin above himself			spelling
+I157	Book II	90		uncomely exigencies	uncomely exigences			spelling
+I158	Book II	91		bee maintain'd by Law	bee discern'd by Law			word
+I159	Book II	91		never caunted a	never counted a			spelling
+I160	Book II	91		nor any iudicial	nor by any iudicial			omission
+I161	Book II	93		Pontificiall Clerks	Pontificial Clerks			spelling
+I162	Book II	93		be render'd to stand	be suffer'd to stand			word
+I163	Book II	94		observ'd in the presence of the	observ'd in presence of the			addition
+I164	Book II	95		those needful pores	those needfull pores			spelling
+M001	Book I	16		conversation	coversation			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M002	Book I	19		inveterate	iuveterate			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M003	Book I	27		which	whch			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M004	Book I	34		doubtlesse	doublesse			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M005	Book I	37		Adultery	Aldultery			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M006	Book I	42		cannot	connot			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M007	Book I	42		Malachy	Mulachy			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M008	Book I	44		Religion	eligion			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M009	Book II	47		the former	the former (print: he former)			print defect (missing/under-inked letter or line-break duplication): restored from context, as for illegible letters in the 1643 TCP text
+M010	Book II	47		convinc't	covinc't			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M011	Book II	48		religion	reliegion			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M012	Book II	48		foul evill	foul evill (print: fou lvill)			print defect (missing/under-inked letter or line-break duplication): restored from context, as for illegible letters in the 1643 TCP text
+M013	Book II	50		if it	it it			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M014	Book II	53		damnation	danmation			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M015	Book II	53		divine	diviue			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M016	Book II	54		upon	uopn			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M017	Book II	57		Rivetus	Kivetus			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M018	Book II	57		Leviticus	Leviticns			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M019	Book II	57		such	sueh			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M020	Book II	57		every	every (print: e-ry)			print defect (missing/under-inked letter or line-break duplication): restored from context, as for illegible letters in the 1643 TCP text
+M021	Book II	58		forg'd	fotg'd			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M022	Book II	59		to lay	to to lay			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M023	Book II	62		falsly	fasly			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M024	Book II	62		better	betrer			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M025	Book II	64		lawes	lewes			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M026	Book II	65		turn'd	tnrn'd			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M027	Book II	68		found	fonnd			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M028	Book II	68		importuning	imortuning			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M029	Book II	80		sanguifie	sauguifie			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+M030	Book II	84		again	again (print: a-again)			print defect (missing/under-inked letter or line-break duplication): restored from context, as for illegible letters in the 1643 TCP text
+M031	Book II	87		human	hnman			misprint: printed form retained (2026-11-30 policy, same as EEBO-TCP)
+
+# Image source: University of California copy of the 1644 edition (title page: "Now the second time revis'd and much augmented ... LONDON, Imprinted in the yeare 1644"), Google-digitized, HathiTrust https://hdl.handle.net/2027/uc1.31175035188625; page images accessed via Wikisource Index:The_Doctrine_and_Discipline_of_Divorce_-_Milton_(1644).djvu (2026-11-28).
+# Coverage: dedicatory epistle (djvu pp. 9-14) and Book I-II (djvu pp. 15-96) fully collated against the page images, 2026-11-28/29. Pages 15-96 except 30, 40, 72 were read by AI proofreading passes and every word-level change was spot-checked; pp. 30, 40, 72 and the epistle were checked directly.
+# Policy (revised 2026-11-30): print readings are followed for spelling, wording, word order and word division. Evident misprints are also kept as printed (30 places), as in the EEBO-TCP texts of 1643 and Areopagitica; only 4 physical defects (letters missing through under-inking, a line-break duplication) are restored from context, as illegible letters were in the 1643 TCP text. Printed errata (p. 82) applied: E001-E006.
+# Dartmouth copytext: Rauner Library copy (Val. 824/M64/P8) of the 1644 edition. Whether the discrepancies are Dartmouth transcription errors or press variants between copies has not been determined.

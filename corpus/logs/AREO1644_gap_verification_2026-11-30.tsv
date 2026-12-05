@@ -1,0 +1,20 @@
+id	location (printed page, line)	TCP gap (A50883)	reading in University of California copy	corpus
+G01	p.2 l.1	such a l[ong]	long	agrees
+G02	p.2 l.2	vertue[s, I]	vertues, I	agrees
+G03	p.12 l.1	[...Manna, is co]mputed	Manna, is computed	agrees
+G04	p.12 l.2	[the heartiest f]eeder	the heartiest feeder	agrees
+G05	p.12 l.3	[enter into a man, ra]ther	enter into a man, rather	agrees
+G06	p.12 l.4	[God uses not t]o captivat	God uses not to captivat	agrees
+G07	p.12 l.4	prescripti[on, but trusts him]	prescription, but trusts him	agrees
+G08	p.12 l.5	(2 letters) prescripti••	on	agrees
+G09	p.12 l.6	there [were but little] work	were but little	agrees
+G10	p.12 l.7	should [grow so fast upon] those	grow so fast upon	agrees
+G11	p.12 l.8	only [by exhortation.]	by exhortation.	agrees
+G12	p.12 l.9	to t[he flesh; b]ut	he flesh; b	agrees
+G13	p.12 l.10	or [such r]eading	such r	agrees
+G14	p.13 l.1	rejects [it, is but a blank ver]tue	it, is but a blank ver-	agrees
+G15	p.13 l.2	an [excrementall whitenesse]	excrementall whitenesse	agrees
+
+# The 15 under-inked gaps in EEBO-TCP A50883 (Thomason E.18[9]) were previously filled from the Dartmouth Reading Room text.
+# 2026-11-30: the EEBO page images of the Thomason copy (ProQuest EEBO, accessed via Yonsei University) are also illegible at these points (clipped margin, pp. 2, 12-13).
+# All 15 were checked against a second copy: University of California copy, Google-digitized, HathiTrust Record 100158354 (page images via Wikimedia Commons file "Areopagitica - John Milton (1644).djvu", djvu pp. 10, 20, 21). Every restored reading agrees with that copy. The source of the restoration is now this copy, not the Dartmouth text.
