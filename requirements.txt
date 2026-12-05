@@ -1,0 +1,2 @@
+# No required packages: the pipeline uses the Python standard library only (Python 3.8+).
+# Optional: openpyxl (writes output/results.xlsx)

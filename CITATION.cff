@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this corpus or code, please cite the Zenodo record and the dissertation."
+title: "Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-05
+authors:
+  - family-names: Kim
+    given-names: Suyong
+    affiliation: "Department of English Language and Literature, Yonsei University"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/leina25/milton-ddd-areopagitica"
+keywords:
+  - John Milton
+  - The Doctrine and Discipline of Divorce
+  - Areopagitica
+  - early modern English
+  - original spelling
+  - EEBO-TCP
+  - corpus linguistics
+  - intertextuality
+  - digital humanities
+  - reproducibility
+preferred-citation:
+  type: thesis
+  thesis-type: "Ph.D. dissertation"
+  title: "An Intertextual Study of John Milton's The Doctrine and Discipline of Divorce and Areopagitica: The Reconfiguration of the Discourse of Liberty and Its Public Turn"
+  authors:
+    - family-names: Kim
+      given-names: Suyong
+  institution:
+    name: "Yonsei University"
+  department: "Department of English Language and Literature"
+  year: 2027
