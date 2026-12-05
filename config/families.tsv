@@ -1,0 +1,55 @@
+id	label	regex_fullmatch_lowercase	note
+liberty	liberty	libert(y|ie|ies)	
+truth	truth	truths?|trueths?	
+charity	charity 계열	charit(y|ie|ies|able)	
+reason	reason	reason.*	
+conscience	conscience	conscien.*|conscionabl.*	
+nature	nature 계열	natur(e|es|al|all|ally)	
+authority	authority 계열	auth?orit(y|ie|ies)|auth?oriz.*	autority, authoriz'd, authorizing 포함
+law	law (좁은 정의)	law|laws|lawes|lawe	표 1.1·판본 비교·세 코퍼스 비교의 기본 정의
+law_ext	law-어간 (lawful·unlawful 포함)	law|laws|lawes|lawe|lawfull?|lawfully|unlawfull?|unlawfully	그림 F4에서만 사용
+marriage	marriage 계열	mar+i?ages?|marr(y|ied|ies|s)|matrimon(y|ie|ial|iall)|wedlock.*|wed	marry·married·marries·marrs·wed·wedlockt 포함(표 3.2: 1643 129, 1644 본문 174)
+divorce	divorce 계열	divor[cs].*	divorses·divorsive 포함(표 3.2: 1643 102, 1644 본문 154)
+free	free/freedom	free|free'd|freely|freedome?|freedomes?	free'd 포함(freewill 제외)
+custom	custom 계열	.*custom.*	
+parlament	Parlament	parl[ai]?aments?	
+book	book	books?|bookes?|booke	
+reform	reform(ation)	reform.*	
+licence	licence 계열	(un)?licen[cs](e|es|'d|'t|t|d|ing|ings|er|ers|ed)?|unlicen't	
+errour	error	errou?rs?|erroures?	
+wisdom	wisdom	wisdome?s?	
+england	England/English	england|english|brittish	Brittish 포함(서한 1회)
+nation	nation(s)	nations?	
+god	God	gods?	
+knowledge	knowledge (know- 전체)	know.*	know, known, knowing, knowledge 등 know- 전체
+learning	learning (learn- 전체)	learn.*	learn- 전체
+sin	sin	sin|sins|sinne|sinnes|sinfull|sinles|sinning|sinner	원고 [72]의 집계와 일치하도록 정의(sinnfull, sinn'd 제외)
+gospel	gospel	gospel.*|evangelick	gospell, gospelliz'd, evangelick 포함
+right	right(s)	rights?	
+reading	reading 계열	read|reads|reading|readings|reader|readers	
+judgement	judgement 계열	judg.*|judicature	judge, judges, judging, judgement(s), judgment, judicature 포함(iudg- 형태 제외)
+ye_you	ye/you (2인칭)	ye|yee|you|your|yours	yee 포함
+public	공적 공간 어휘군	commonwealths?|nations?|england|english|brittish|cit(y|ies|ty)|publick|publicke|states?|parl[ai]?aments?|peoples?	commonwealth, nation, England/English/Brittish, city, publick, state, Parlament, people
+private	사적 공간 어휘군	wife|wives|husbands?|house|houses|houshold|housholds|household|households|home|famil(y|ie|ies)|domestic?k?e?	wife/wives, husband(s), house/houshold/household, home, family, domestick
+house	house/houshold/home/family	house|houses|houshold|housholds|household|households|home|famil(y|ie|ies)|domestic?k?e?	사적 공간 어휘군에서 wife·husband를 뺀 것
+wife	wife/wives	wife|wives	
+husband	husband(s)	husbands?	
+people	people	peoples?	
+state	state(s)	states?	
+commonwealth	commonwealth	commonwealths?	
+city	city/cities	cit(y|ies|ty)	
+bondage	bondage 계열	bond.*	bond, bonds, bondage, bondmen
+servitude	servitude	servitude	
+canon	canon	canon|canons|canonicall	
+scripture	scripture	scriptures?	
+printing	printing 계열	print|prints|printed|printer|printers|printing	
+media	매체 어휘군	books?|bookes?|booke|read|reads|reading|readings|reader|readers|(un)?licen[cs](e|es|'d|'t|t|d|ing|ings|er|ers|ed)?|unlicen't|print|prints|printed|printer|printers|printing	book + reading + licence + printing
+cognitive	인식 어휘군	truths?|trueths?|know.*|learn.*|wisdome?s?|trial|triall|trials|choice|choices|choicest|opinions?	truth, know-, learn-, wisdom, trial, choice, opinion
+relational	관계 어휘군	charit(y|ie|ies|able)|solace|peace|conversations?	charity, solace, peace, conversation
+sf_cognition	인식 의미장	truths?|trueths?|reason.*|conscien.*|conscionabl.*|judg.*|judicature	truth + reason + conscience + judgement
+sf_liberty	자유 의미장	libert(y|ie|ies)|free|free'd|freely|freedome?|freedomes?|bond.*|servitude	liberty + free + bondage + servitude
+sf_authority	권위 의미장	.*custom.*|canon|canons|canonicall|law|laws|lawes|lawe|(un)?licen[cs](e|es|'d|'t|t|d|ing|ings|er|ers|ed)?|unlicen't	custom + canon + law + licence
+hardness	hardness	hardn(es|esse|ess)	
+jews	Jews	jews?	
+dispence	dispence 계열	dispen[cs](e|es|ing|'t)	
+fagius	Fagius	fagius	

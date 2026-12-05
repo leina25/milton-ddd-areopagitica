@@ -1,0 +1,56 @@
+{
+ "token_regex": "[A-Za-zÆæ]+(?:['’][A-Za-zÆæ]+)*",
+ "token_notes": "소문자화, ’→' 통일, 숫자·& 제외. 제목행과 'The End.' 제외.",
+ "per": 1000,
+ "ll_thresholds": {
+  "*": 3.84,
+  "**": 6.63,
+  "***": 10.83,
+  "****": 15.13
+ },
+ "bonferroni_alpha": 0.05,
+ "collocation_window": 5,
+ "collocation_min_freq": {
+  "law": 3,
+  "reason": 3,
+  "liberty": 2,
+  "charity": 2
+ },
+ "network_window": 10,
+ "network_concepts": [
+  "truth",
+  "reason",
+  "liberty",
+  "free",
+  "law",
+  "marriage",
+  "divorce",
+  "knowledge",
+  "conscience",
+  "licence",
+  "book",
+  "god",
+  "charity",
+  "custom",
+  "judgement",
+  "reading",
+  "nature",
+  "scripture",
+  "errour",
+  "reform",
+  "parlament"
+ ],
+ "alignment": {
+  "method": "TF-IDF cosine (smooth idf = ln((1+N)/(1+df))+1, L2 norm)",
+  "correspond_min": 0.55,
+  "new_max": 0.35,
+  "sensitivity": [
+   0.3,
+   0.4
+  ],
+  "verbatim_min": 0.95
+ },
+ "segments": 10,
+ "keyword_min_total": 5,
+ "keyword_top": 10
+}
