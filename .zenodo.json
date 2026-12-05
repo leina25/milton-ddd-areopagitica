@@ -3,14 +3,37 @@
   "upload_type": "dataset",
   "description": "<p>Edition-separated original-spelling corpora of John Milton's <i>The Doctrine and Discipline of Divorce</i> (1643 first edition; 1644 revised edition, Books I-II and the epistle 'To the Parlament') and <i>Areopagitica</i> (1644), with genre and period control texts, full editorial logs, analysis code and all numerical results of the doctoral dissertation <i>An Intertextual Study of John Milton's The Doctrine and Discipline of Divorce and Areopagitica</i> (Yonsei University). The 1644 text was collated word by word with the page images; the 1643 text and Areopagitica derive from EEBO-TCP. Running <code>python reproduce.py</code> (Python 3.8+, standard library) regenerates every table and checks it against published checksums. Methods: log-likelihood keyness with Bonferroni correction, collocation, concept co-occurrence networks, TF-IDF sentence alignment between editions, block-bootstrap confidence intervals and permutation tests. Use of generative AI is disclosed in AI_USE.md.</p>",
   "creators": [
-    {"name": "Kim, Suyung", "affiliation": "Yonsei University"}
+    {
+      "name": "Kim, Suyung",
+      "affiliation": "Yonsei University",
+      "orcid": "0009-0006-0032-5640"
+    }
   ],
   "license": "cc-by-sa-4.0",
-  "keywords": ["John Milton", "The Doctrine and Discipline of Divorce", "Areopagitica", "early modern English", "original spelling", "EEBO-TCP", "corpus linguistics", "intertextuality", "digital humanities", "reproducibility"],
+  "keywords": [
+    "John Milton",
+    "The Doctrine and Discipline of Divorce",
+    "Areopagitica",
+    "early modern English",
+    "original spelling",
+    "EEBO-TCP",
+    "corpus linguistics",
+    "intertextuality",
+    "digital humanities",
+    "reproducibility"
+  ],
   "language": "eng",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "related_identifiers": [
-    {"identifier": "https://github.com/leina25/milton-ddd-areopagitica", "relation": "isSupplementTo", "scheme": "url"},
-    {"identifier": "https://leina25.github.io/milton-ddd-areopagitica/", "relation": "isDocumentedBy", "scheme": "url"}
+    {
+      "identifier": "https://github.com/leina25/milton-ddd-areopagitica",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://leina25.github.io/milton-ddd-areopagitica/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
   ]
 }
