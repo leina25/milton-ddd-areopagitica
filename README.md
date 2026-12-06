@@ -12,6 +12,10 @@ It is, to our knowledge, the first openly available, edition-separated original-
 
 Browse the texts, track Milton's revision from 1643 to 1644 sentence by sentence, search the concordance, compute frequencies and keyness, inspect every AI-assisted reading next to its page image with its approval status, check reproducibility, and view every result table and editorial log at **https://leina25.github.io/milton-ddd-areopagitica/** (no installation needed). The site is built from this repository by `python scripts/build_site.py`.
 
+## Changes in v1.3.4
+
+The verdict column of `TOPIC_2_verdicts.csv` now follows the rule stated in the dissertation (table 5.6): verdicts are assigned from the *Areopagitica* vs. the three 1644 toleration pamphlets comparison (LL and 500-word block-bootstrap interval), with the same strings as table 5.6 (`아레오 고유`, `아레오에서만 낮음`, `두 저작 모두 관용론보다 낮음`, `관용론 공통`, `판정 보류`). `conscience` and `judgement` read `두 저작 모두 관용론보다 낮음`; the public-space lexis reads `판정 보류` (LL 4.86, interval −0.75~+0.05). No frequency, LL or interval changes. One appendix table is added: `S1-3d` gives the token share and concept densities of new (cos<0.35) and preserved (cos≥0.55) sentences of the 1644 body (new: 44.9% of sentences, 37.2% of tokens; law 12.27 vs. 7.90 per 1,000 words, sin 4.02 vs. 1.18, reason 1.93 vs. 2.59, charity 0.82 vs. 1.41). The reference file now lists 57 result tables (59 CSV files including the two witness tables).
+
 ## Changes in v1.3.3
 
 Four appendix tables added. No number in the existing tables changed, and the corpus is untouched.
@@ -23,7 +27,7 @@ Four appendix tables added. No number in the existing tables changed, and the co
 | `S1-2c` | Top 15 collocates of *law* and *reason* by edition and in AREO, ties at the fifteenth frequency included; AREO rows from two co-occurrences up | 3.3.3, 3.3.7 and the note to table 3.4 (`judiciall` 7, `giver` 6, `morall` 3); 2.3, 4.2.2 (`kills` 4, MI 6.23; `image` 2; `freedom` 2) |
 | `S2-5b` | Concept co-occurrence network (±10) for the *liberty* and *free* hubs in DDD43, BODY and AREO | the note to table 4.7 (*liberty–free* 4) |
 
-The reference file now lists 57 result tables (59 CSV files including the two witness tables). The note in `S0_corpus` now reads “35 keying places checked (31 corrected, 4 printed forms kept)”, matching section 1.4, and this page no longer reports 34 compositorial errors (30 were corrected; the log holds 34 rows).
+The reference file now lists 56 result tables (58 CSV files including the two witness tables). The note in `S0_corpus` now reads “35 keying places checked (31 corrected, 4 printed forms kept)”, matching section 1.4, and this page no longer reports 34 compositorial errors (30 were corrected; the log holds 34 rows).
 
 ## Changes in v1.3.2
 
@@ -101,9 +105,9 @@ Generative AI was used openly in this project, and how it was used is documented
 
 Please cite both the dataset and the dissertation. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.3) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24866283
+> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.4) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24883832
 
-All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.3 is this version: it adds the four appendix tables listed above and changes no number in the earlier tables (https://doi.org/10.5281/zenodo.24866283). The version cited in the dissertation is Version 1.3.0 (https://doi.org/10.5281/zenodo.24863367); Versions 1.3.1–1.3.3 change no number reported there (label fixes, the four appendix tables, and the verification record).
+All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.4 is this version (https://doi.org/10.5281/zenodo.24883832): it aligns the verdict column of `TOPIC_2` with table 5.6 and adds `S1-3d`, and changes no number in the earlier tables. The version cited in the dissertation is Version 1.3.4; Versions 1.3.1–1.3.3 changed no number reported there (label fixes, four appendix tables, and the verification record).
 
 ## License
 
