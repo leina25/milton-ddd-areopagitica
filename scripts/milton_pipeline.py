@@ -173,7 +173,22 @@ def tfidf_alignment():
     # 문장별 최고 유사도(감사용)
     detail = [['corpus', 'No.', 'Book', 'best_cos'] ] + [['1643', s43[i]['No.'], '', round(b, 4)] for i, b in enumerate(best43)] + \
              [['1644', s44[j]['No.'], s44[j]['Book'], round(b, 4)] for j, b in enumerate(best44)]
-    return rows, ex, detail, (best43, best44, [r['Book'] for r in s44])
+    # 신규 문장과 보존 문장의 토큰 비중·개념어 밀도 (표 3.5의 분모 차이를 설명하는 부록 표)
+    gi = {'new': [j for j, b in enumerate(best44) if b < lo], 'keep': [j for j, b in enumerate(best44) if b >= hi]}
+    toks = {g: [d44[j] for j in idx] for g, idx in gi.items()}
+    nt = {g: sum(len(t) for t in v) for g, v in toks.items()}
+    total44 = sum(len(t) for t in d44)
+    s1d = [['문장 수', f'{len(gi["new"])}문장', f'{len(gi["keep"])}문장', f'중간 구간 {len(best44) - len(gi["new"]) - len(gi["keep"])}문장 제외'],
+           ['토큰 수', f'{nt["new"]:,}어', f'{nt["keep"]:,}어', f'1644년 본문 전체 {total44:,}어'],
+           ['평균 문장 길이', f'{nt["new"] / len(gi["new"]):.1f}어', f'{nt["keep"] / len(gi["keep"]):.1f}어', ''],
+           ['본문 토큰 비중', f'{100 * nt["new"] / total44:.1f}%', f'{100 * nt["keep"] / total44:.1f}%', f'중간 구간 {100 * (total44 - nt["new"] - nt["keep"]) / total44:.1f}%; 문장 수 비중과 다름']]
+    for fam in ['law', 'sin', 'reason', 'charity', 'conscience', 'judgement', 'liberty']:
+        vals = []
+        for g in ('new', 'keep'):
+            c = sum(1 for t in toks[g] for w in t if FAM[fam].fullmatch(w))
+            vals.append(f'{1000 * c / nt[g]:.2f} ({c})')
+        s1d.append([f'{LAB[fam]} /1,000어', vals[0], vals[1], '괄호 안은 원빈도'])
+    return rows, ex, detail, (best43, best44, [r['Book'] for r in s44]), s1d
 
 # ---------------------------------------------------------------- 3. 분석
 def run():
@@ -243,10 +258,12 @@ def run():
             rows.append([LAB[fm], c.name, n, f'{minf}회 이상', f'{len(res)}개', txt, mis])
     R['S1-2c_collocates_law_reason_top15'] = (f"law·reason 연어 상위 15(공기빈도 동률 포함; 문맥창 ±{CFG['collocation_window']}어, 기능어 제외) — 판본별·『아레오파기티카』(2회 이상)",
         ['개념어', '코퍼스', '노드 빈도', '공기빈도 하한', '수록 어형 수', '상위 연어(공기빈도)', 'MI'], rows)
-    al, ex, detail, AL_RAW = tfidf_alignment()
+    al, ex, detail, AL_RAW, s1d = tfidf_alignment()
     R['S1-3_alignment_tfidf'] = ('문장 대응 (TF-IDF 코사인)', ['항목', '값'], al)
     R['S1-3b_alignment_examples'] = ('대표 대응쌍', ['검색 구절(1643)', 'cos', '1644 위치', '1644 대응 문장(앞 200자)'], ex)
     R['S1-3c_alignment_per_sentence'] = ('문장별 최고 유사도(감사용)', detail[0], detail[1:])
+    R['S1-3d_new_vs_preserved'] = (f'신규 문장(cos<{CFG["alignment"]["new_max"]})과 보존 문장(cos≥{CFG["alignment"]["correspond_min"]})의 토큰 비중과 개념어 밀도 (1644년 본문)',
+        ['지표', f'신규 문장(cos<{CFG["alignment"]["new_max"]})', f'보존 문장(cos≥{CFG["alignment"]["correspond_min"]})', '비고'], s1d)
     rows = []
     for fm in ['law', 'sin', 'gospel', 'right', 'charity', 'conscience', 'reason', 'nature', 'divorce', 'god', 'marriage']:
         a, b = C43.f(fm), C44.f(fm)

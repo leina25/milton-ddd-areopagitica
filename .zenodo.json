@@ -1,7 +1,7 @@
 {
   "title": "Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline",
   "upload_type": "dataset",
-  "description": "<p>Edition-separated original-spelling corpora of John Milton's <i>The Doctrine and Discipline of Divorce</i> (1643 first edition; 1644 revised edition, Books I-II and the epistle 'To the Parlament') and <i>Areopagitica</i> (1644), with genre and period control texts, full editorial logs, analysis code and all numerical results of the doctoral dissertation <i>An Intertextual Study of John Milton's The Doctrine and Discipline of Divorce and Areopagitica</i> (Yonsei University). The 1644 text was collated word by word with the page images; the 1643 text and Areopagitica derive from EEBO-TCP. Running <code>python reproduce.py</code> (Python 3.8+, standard library) regenerates every table and checks it against published checksums. Methods: log-likelihood keyness with Bonferroni correction, collocation, concept co-occurrence networks, TF-IDF sentence alignment between editions, block-bootstrap confidence intervals and permutation tests. Use of generative AI is disclosed in AI_USE.md.</p>",
+  "description": "<p>Edition-separated original-spelling corpora of John Milton's <i>The Doctrine and Discipline of Divorce</i> (1643 first edition; 1644 revised edition, Books I-II and the epistle 'To the Parlament') and <i>Areopagitica</i> (1644), with genre and period control texts, full editorial logs, analysis code and all numerical results of the doctoral dissertation <i>An Intertextual Study of John Milton's The Doctrine and Discipline of Divorce and Areopagitica</i> (Yonsei University). The 1644 text was collated word by word with the page images; the 1643 text and Areopagitica derive from EEBO-TCP. Running <code>python reproduce.py</code> (Python 3.8+, standard library) regenerates every table and checks it against published checksums. Methods: log-likelihood keyness with Bonferroni correction, collocation, concept co-occurrence networks, TF-IDF sentence alignment between editions, block-bootstrap confidence intervals and permutation tests. Version 1.3.4 aligns the TOPIC_2 verdict column with table 5.6 of the dissertation and adds the S1-3d table (token share and concept densities of new vs preserved sentences). Use of generative AI is disclosed in AI_USE.md.</p>",
   "creators": [
     {
       "name": "Kim, Suyung",
@@ -23,7 +23,7 @@
     "reproducibility"
   ],
   "language": "eng",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "related_identifiers": [
     {
       "identifier": "https://github.com/leina25/milton-ddd-areopagitica",

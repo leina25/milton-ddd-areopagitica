@@ -23,7 +23,7 @@ Four appendix tables added. No number in the existing tables changed, and the co
 | `S1-2c` | Top 15 collocates of *law* and *reason* by edition and in AREO, ties at the fifteenth frequency included; AREO rows from two co-occurrences up | 3.3.3, 3.3.7 and the note to table 3.4 (`judiciall` 7, `giver` 6, `morall` 3); 2.3, 4.2.2 (`kills` 4, MI 6.23; `image` 2; `freedom` 2) |
 | `S2-5b` | Concept co-occurrence network (±10) for the *liberty* and *free* hubs in DDD43, BODY and AREO | the note to table 4.7 (*liberty–free* 4) |
 
-The reference file now lists 56 result tables (58 CSV files including the two witness tables). The note in `S0_corpus` now reads “35 keying places checked (31 corrected, 4 printed forms kept)”, matching section 1.4, and this page no longer reports 34 compositorial errors (30 were corrected; the log holds 34 rows).
+The reference file now lists 57 result tables (59 CSV files including the two witness tables). The note in `S0_corpus` now reads “35 keying places checked (31 corrected, 4 printed forms kept)”, matching section 1.4, and this page no longer reports 34 compositorial errors (30 were corrected; the log holds 34 rows).
 
 ## Changes in v1.3.2
 
@@ -44,7 +44,7 @@ python reproduce.py
 ```
 
 - Python 3.8 or later, standard library only (optional: `openpyxl` for `output/results.xlsx`).
-- The script runs the five analysis steps and compares all 56 result tables with `expected/tables.sha256`.
+- The script runs the five analysis steps and compares all 57 result tables with `expected/tables.sha256`.
 - `PASS` means you obtained exactly the numbers reported in the dissertation. Verified on Windows 11 / Python 3.13.12 (2026-12-05) and in-browser Python 3.12 (Pyodide).
 - `python reproduce.py --witness` additionally compares the 1644 text with the Dartmouth and Wikisource witnesses (downloads the Dartmouth pages; internet required).
 

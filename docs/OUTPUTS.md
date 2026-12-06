@@ -33,7 +33,7 @@ Abbreviations: DDD43 = 1643 first edition; BODY = 1644 Books I–II; EP = 1644 e
 | S1-2 | Collocates (±5) |
 | S1-2b | Word-form keyness DDD43 vs BODY with function words and one-letter forms kept (`keyword_mode: form_all`) |
 | S1-2c | Top 15 collocates of *law* and *reason* by edition and in AREO, ties at the fifteenth frequency included; AREO rows from two co-occurrences up |
-| S1-3, S1-3b, S1-3c | Sentence alignment summary, examples, per-sentence best scores |
+| S1-3, S1-3b, S1-3c, S1-3d | Sentence alignment summary, examples, per-sentence best scores; token share and concept densities of new (cos<0.35) vs preserved (cos≥0.55) sentences |
 | S1-4, S1-5 | Legal and theological terms; words of added argument |
 | S2-1 … S2-8 | Three-corpus comparisons: concepts, legal chains, keywords, shared concepts, co-occurrence network, discourse space, reconfiguration, collocates of liberty |
 | S2-3b | Word-form keyness EP vs BODY with function words and one-letter forms kept |

@@ -8,10 +8,11 @@
   WAL  [William Walwyn], The Compassionate Samaritane (2판, 1644 표제/1645.1) A97096
   TOL  세 편 합산
 결과: output/tables/TOPIC_1_families.csv, TOPIC_2_verdicts.csv, TOPIC_3_profiles.csv
-판정 규칙(TOPIC_2): 『아레오파기티카』(AREO)와 1644 증보판(ED)의 차이가 있는 어휘에 대해
-  - AREO가 TOL보다도 유의하게 높고(LL>=3.84) 블록 부트스트랩 구간이 0을 포함하지 않으면 '밀턴(아레오) 고유'
-  - AREO와 TOL의 차이가 유의하지 않고 TOL이 ED보다 유의하게 높으면 '관용론 공통'
-  - 그 밖은 '판정 보류'
+판정 규칙(TOPIC_2): 『아레오파기티카』(AREO) 대 1644년 관용론 3편(TOL) 비교의 LL과 블록 부트스트랩 95% 구간으로만 매긴다(논문 표 5.6과 동일).
+  - LL이 유의하지 않으면 '관용론 공통'(구분되지 않음)
+  - LL이 유의하나 구간이 0을 포함하면 '판정 보류'
+  - LL이 유의하고 구간이 0을 배제하면 방향을 적는다: AREO가 높으면 '아레오 고유',
+    AREO가 낮고 TOL이 ED보다도 유의하게 높으면 '두 저작 모두 관용론보다 낮음', 그 밖에는 '아레오에서만 낮음'
 """
 import os, re, csv, json, math, random
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -77,15 +78,13 @@ save('TOPIC_1_families', '1644 증보판·아레오파기티카와 1644년 관�
 rows = []
 for fam in FAMS:
     x = res[fam]; ra = x['v']['AREO'] / x['n']['AREO']; re_ = x['v']['ED'] / x['n']['ED']; rt = x['v']['TOL'] / x['n']['TOL']
-    if x['ll_ae'] < 3.84: verdict = '아레오와 증보판 차이 없음(비교 대상 아님)'
-    elif ra > re_:
-        if ra > rt and x['ll_at'] >= 3.84 and x['lo'] > 0: verdict = '밀턴(아레오) 고유: 관용론보다도 높음'
-        elif x['ll_at'] < 3.84 and rt > re_ and x['ll_te'] >= 3.84: verdict = '관용론 공통: 관용론과 구분되지 않음'
-        else: verdict = '판정 보류'
-    else:
-        if ra < rt and x['ll_at'] >= 3.84 and x['hi'] < 0: verdict = '아레오에서만 낮음: 관용론보다도 낮음'
-        elif x['ll_at'] < 3.84 and rt < re_ and x['ll_te'] >= 3.84: verdict = '관용론 공통: 관용론도 증보판보다 낮음'
-        else: verdict = '판정 보류'
+    sig = x['ll_at'] >= 3.84
+    excl = x['lo'] > 0 or x['hi'] < 0
+    if not sig: verdict = '관용론 공통'
+    elif not excl: verdict = '판정 보류'
+    elif ra > rt: verdict = '아레오 고유'
+    elif x['ll_te'] >= 3.84 and rt > re_: verdict = '두 저작 모두 관용론보다 낮음'
+    else: verdict = '아레오에서만 낮음'
     rows.append([LAB[fam], r2(re_ * 1000), r2(ra * 1000), r2(rt * 1000), verdict])
 save('TOPIC_2_verdicts', '아레오파기티카의 어휘 변화는 밀턴 고유인가, 1644년 관용론의 공통 언어인가', ['어휘(군)', '증보판 /1,000', '아레오 /1,000', '관용론 /1,000', '판정'], rows)
 P = ['truth', 'knowledge', 'reading', 'book', 'licence', 'learning', 'conscience', 'liberty', 'reason', 'law', 'charity', 'custom', 'errour', 'judgement', 'authority']

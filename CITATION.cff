@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this corpus or code, please cite the Zenodo record and the dissertation."
 title: "Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline"
 type: dataset
-version: 1.3.3
+version: 1.3.4
 date-released: 2026-12-06
-doi: 10.5281/zenodo.24866283
+doi: 10.5281/zenodo.24857903
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24857903
@@ -12,6 +12,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24866283
     description: Version 1.3.3 (four appendix tables added)
+  - type: doi
+    value: 10.5281/zenodo.24857903
+    description: Version 1.3.4 (TOPIC_2 verdict column aligned with table 5.6; S1-3d added)
   - type: doi
     value: 10.5281/zenodo.24863367
     description: Version 1.3.0 (cited in the dissertation)
