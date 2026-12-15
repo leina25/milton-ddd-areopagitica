@@ -35,7 +35,7 @@ Checks run on the published files: row counts (364 / 68 / 702 / 352 = 1,486), `N
 
 ## What this is and is not
 
-It is a reading aid and a translation memory for the Korean quotations of the dissertation: a sentence can be located by `No.`, read beside the original, and cited by the page that `corpus/citations/citation_map.tsv` gives. It is not a published literary translation, it is not offered as a model of how Milton should be rendered into Korean, and it plays no part in any number reported in `output/` — the quantitative results use the English corpus only. Readers quoting Milton in Korean should quote their own translation, or this one with the sentence number.
+It is a reading aid and a translation memory for Korean quotations of Milton's prose: a sentence can be located by `No.`, read beside the original, and cited by the page that `corpus/citations/citation_map.tsv` gives. It is not a published literary translation, it is not offered as a model of how Milton should be rendered into Korean, and it plays no part in any number reported in `output/` — the quantitative results use the English corpus only. Readers quoting Milton in Korean should quote their own translation, or this one with the sentence number.
 
 Its production is disclosed in [AI_USE.md](../../AI_USE.md) like the rest of the project's AI-assisted work.
 
@@ -56,4 +56,4 @@ The workbook is binary and its checksum changes with the office program that re-
 
 네 작품(1643년판 364문장, 1644년판 헌정서한 68문장·본문 702문장, 『아레오파기티카』 352문장) 모두 **1,486문장**을 한 문장씩 영어 원문과 한국어로 나란히 놓은 자료입니다. 문장 번호(`No.`)는 `corpus/sentences/`와 같으므로, 원문 한 문장에서 한국어로, 다시 `corpus/citations/citation_map.tsv`의 원간본 쪽수로 그대로 따라갈 수 있습니다. 엑셀 파일은 같은 내용을 시트 5개(요약 + 작품별 4개)로 묶은 것이고, TSV 4개와 셀 단위로 대조해 차이가 없음을 확인했습니다.
 
-한국어는 2026-12-15에 12~24문장 단위로 옮겼으며 요약·생략 없이 문장마다 대응하는 한 문장으로 처리했습니다(핵심 용어는 위 표대로 고정). **논문에 인용하실 때는 각자 번역을 쓰시거나, 이 번역을 쓴다면 문장 번호를 함께 적어 주세요.** 이 번역은 논문의 어떤 수치에도 쓰이지 않았고(계량 분석은 영어 코퍼스만 사용), 문학적 번역본으로 공개하는 것이 아닙니다.
+한국어는 2026-12-15에 12~24문장 단위로 옮겼으며 요약·생략 없이 문장마다 대응하는 한 문장으로 처리했습니다(핵심 용어는 위 표대로 고정). **인용하실 때는 각자 번역을 쓰시거나, 이 번역을 쓴다면 문장 번호를 함께 적어 주세요.** 이 번역은 논문의 어떤 수치에도 쓰이지 않았고(계량 분석은 영어 코퍼스만 사용), 문학적 번역본으로 공개하는 것이 아닙니다.
