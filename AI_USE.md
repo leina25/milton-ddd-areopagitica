@@ -13,11 +13,14 @@ This project uses generative AI openly. This statement follows the Yonsei Univer
 | Collation with page images | Assisted in reading 17th-century type from the page images and in listing differences between witnesses | Every change is logged reading by reading (`corpus/logs/`); a sample of the lexical differences was re-checked against the images |
 | Code | Claude Code drafted and revised the Python analysis programs; all reported numbers were obtained by running them | Statistical design (measures, thresholds, corrections, controls) chosen by the author; scripts are open for inspection |
 | Checking | Compared script output with the dissertation tables cell by cell | Discrepancies resolved by the author |
+| Korean parallel text | The Korean rendering of the 1,486 sentences was drafted with AI assistance on 2026-12-15, in blocks of 12–24 sentences, under a glossary fixed for the project | The author set the task and the terminology; completeness of every file was checked by program (row counts, English identical to the corpus, no empty field, workbook equal to the TSV files) |
+| Argument analysis report | The analysis script, the five concept axes, the agent and deontic categories and the report text were drafted with AI assistance, following the author's brief | Every number comes from the script running over the published corpus (`docs/analysis/tables/arg_agency_analysis.py`, standard library only); the report is published under the author's responsibility |
 
 ## What AI did not do
 - It did not formulate the research questions, the two-stage model of the discourse of liberty, or the interpretation of results.
 - It did not generate or alter data values.
 - It is not an author of this work. The author is responsible for the accuracy, integrity and originality of the corpus, code and results.
+- The Korean parallel text is not a published literary translation: it is a reading aid, it plays no part in any reported number, and the English corpus remains the text analysed.
 
 ## Why this matters
 Historical corpus work has been limited by the cost of producing and checking accurate transcriptions. Here AI made it feasible for a single researcher to collate an entire 88-page edition with its page images and to log every decision, and to turn a dissertation's statistics into a pipeline anyone can rerun. Because every AI-assisted step leaves a human-checkable record, the method can be extended to the rest of Milton's prose and to other early modern authors without lowering the standard of verification.
@@ -28,5 +31,6 @@ Historical corpus work has been limited by the cost of producing and checking ac
 
 - 사용 도구: Anthropic Claude Code(파이썬 프로그램 작성), Claude(Aside 에이전트, 원본 대조 판독 보조), 2026년 7~12월.
 - 활용 범위: Claude Code로 코퍼스 전처리와 계량 분석 파이썬 프로그램을 만들고, 그 프로그램을 실행해 모든 수치를 얻음. 1644 증보판 작업용 전사본 조립, 원본 이미지 판독 보조와 판본 차이 목록 작성, 결과 표와 논문 표 대조.
+- v1.3.5 부속 자료: 1,486문장 한영대조의 한국어는 2026-12-15에 12~24문장 단위로 AI 보조로 옮겼고(용어는 프로젝트 공통 표기로 고정, 완전성은 프로그램으로 검증), 논증 궤적 분석 보고서와 표 S0~S18도 AI 보조로 작성했습니다. 표의 모든 수치는 공개 코퍼스에 스크립트를 돌려 얻은 값이며, 한영대조는 논문의 어떤 수치에도 쓰이지 않는 읽기 보조 자료입니다.
 - 활용하지 않은 범위: 연구 질문, 2단계 모델, 결과 해석, 데이터 값 생성. 분석 실행 중에는 AI를 호출하지 않으며 모든 수치는 공개 스크립트로 재현된다.
 - 모든 판독 변경은 `corpus/logs/`에 한 건씩 기록했고, 최종 책임은 연구자에게 있다.

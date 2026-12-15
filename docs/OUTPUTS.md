@@ -42,3 +42,16 @@ Abbreviations: DDD43 = 1643 first edition; BODY = 1644 Books I–II; EP = 1644 e
 | T-1 … T-4 | Profile and keyness of EP |
 | COLL_3 | Collocates of conscience, AREO vs TOL |
 | W_1, W_2 | Word-level comparison with the Dartmouth and Wikisource witnesses (`--witness` only) |
+
+## Companion materials (v1.3.5, outside the checksum check)
+
+| Path | Content |
+|---|---|
+| `corpus/citations/citation_map.tsv` | Printed page of every one of the 1,486 sentences; columns `Corpus`, `No.`, `Book`, `Chapter`, `Para`, `OrigPage`, `Signature`, `PageConfidence` (`exact` / `bounded_range`), `SourceBasis`, `English` |
+| `corpus/citations/anchor_citations_verified.tsv` | 15 close-reading anchors and 99 dissertation quotations with the page, the recommended citation form and the evidence; Korean columns |
+| `corpus/bilingual_ko/*.tsv` | Korean parallel text, one file per corpus, same `No.` as `corpus/sentences/`; `Milton_1643_1644_한영대조_전체문장.xlsx` holds all 1,486 sentences in five sheets |
+| `docs/analysis/argument_agency_analysis_ko.pdf` | Korean report on the argument trajectory and the agent and deontic structure of the four corpora (15 pages) |
+| `docs/analysis/tables/S0`–`S18` | The nineteen tables behind the report (Korean column names; the guide is `docs/analysis/README.md`) |
+| `docs/analysis/tables/arg_agency_analysis.py` | Script that regenerates those nineteen tables from `corpus/sentences/` and `config/settings.json` |
+
+Unlike the `output/` tables above, these are not compared against `expected/tables.sha256`; `reproduce.py` neither writes nor checks them.

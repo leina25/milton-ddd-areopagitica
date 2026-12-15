@@ -1,0 +1,25 @@
+﻿작품,계열,계열 이름,원빈도,"/1,000어"
+DDD1643,C1,조건·양보(if·unless·though),163,7.40
+DDD1643,C2,추론(therefore·hence·thus),61,2.77
+DDD1643,C3,인과(because·since·for),57,2.59
+DDD1643,C4,대조(but·yet·nevertheless),282,12.81
+DDD1643,C3b,인과 'for' 절두,70,3.18
+DDD1643,C0,연결어 합계(중복 포함),633,28.75
+DDD1644_epistle,C1,조건·양보(if·unless·though),20,5.73
+DDD1644_epistle,C2,추론(therefore·hence·thus),6,1.72
+DDD1644_epistle,C3,인과(because·since·for),8,2.29
+DDD1644_epistle,C4,대조(but·yet·nevertheless),49,14.03
+DDD1644_epistle,C3b,인과 'for' 절두,7,2.00
+DDD1644_epistle,C0,연결어 합계(중복 포함),90,25.77
+DDD1644_body,C1,조건·양보(if·unless·though),284,7.85
+DDD1644_body,C2,추론(therefore·hence·thus),89,2.46
+DDD1644_body,C3,인과(because·since·for),85,2.35
+DDD1644_body,C4,대조(but·yet·nevertheless),490,13.54
+DDD1644_body,C3b,인과 'for' 절두,100,2.76
+DDD1644_body,C0,연결어 합계(중복 포함),1048,28.96
+AREO1644,C1,조건·양보(if·unless·though),124,6.88
+AREO1644,C2,추론(therefore·hence·thus),44,2.44
+AREO1644,C3,인과(because·since·for),32,1.78
+AREO1644,C4,대조(but·yet·nevertheless),239,13.27
+AREO1644,C3b,인과 'for' 절두,35,1.94
+AREO1644,C0,연결어 합계(중복 포함),474,26.31

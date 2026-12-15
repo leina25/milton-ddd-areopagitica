@@ -1,0 +1,41 @@
+﻿작품,계열,계열 이름,원빈도,"/1,000어"
+DDD1643,M1,의무·당위(must·ought·should·shall),188,8.54
+DDD1643,M2,금지(forbid·prohibit·restrain),50,2.27
+DDD1643,M3,허용(permit·allow·suffer·let),71,3.22
+DDD1643,M4,강제(force·compel·oblige·bind·require),77,3.50
+DDD1643,M5,불가능·금지된 가능(cannot·may not),84,3.82
+DDD1643,M0,당위 표현 합계,470,21.35
+DDD1643,MP,수동태 당위(행위자 생략),10,0.45
+DDD1643,MN,행위자 범주 없는 당위 문장,47,20.35
+DDD1643,MS,2인칭 대상 당위 문장,7,3.03
+DDD1643,MP%,당위 중 수동 비율(%),,2.13
+DDD1644_epistle,M1,의무·당위(must·ought·should·shall),18,5.15
+DDD1644_epistle,M2,금지(forbid·prohibit·restrain),4,1.15
+DDD1644_epistle,M3,허용(permit·allow·suffer·let),17,4.87
+DDD1644_epistle,M4,강제(force·compel·oblige·bind·require),3,0.86
+DDD1644_epistle,M5,불가능·금지된 가능(cannot·may not),2,0.57
+DDD1644_epistle,M0,당위 표현 합계,44,12.60
+DDD1644_epistle,MP,수동태 당위(행위자 생략),0,0.00
+DDD1644_epistle,MN,행위자 범주 없는 당위 문장,6,22.22
+DDD1644_epistle,MS,2인칭 대상 당위 문장,5,18.52
+DDD1644_epistle,MP%,당위 중 수동 비율(%),,0.00
+DDD1644_body,M1,의무·당위(must·ought·should·shall),288,7.96
+DDD1644_body,M2,금지(forbid·prohibit·restrain),76,2.10
+DDD1644_body,M3,허용(permit·allow·suffer·let),148,4.09
+DDD1644_body,M4,강제(force·compel·oblige·bind·require),118,3.26
+DDD1644_body,M5,불가능·금지된 가능(cannot·may not),143,3.95
+DDD1644_body,M0,당위 표현 합계,773,21.36
+DDD1644_body,MP,수동태 당위(행위자 생략),21,0.58
+DDD1644_body,MN,행위자 범주 없는 당위 문장,119,28.07
+DDD1644_body,MS,2인칭 대상 당위 문장,14,3.30
+DDD1644_body,MP%,당위 중 수동 비율(%),,2.72
+AREO1644,M1,의무·당위(must·ought·should·shall),158,8.77
+AREO1644,M2,금지(forbid·prohibit·restrain),41,2.28
+AREO1644,M3,허용(permit·allow·suffer·let),25,1.39
+AREO1644,M4,강제(force·compel·oblige·bind·require),14,0.78
+AREO1644,M5,불가능·금지된 가능(cannot·may not),50,2.78
+AREO1644,M0,당위 표현 합계,288,15.99
+AREO1644,MP,수동태 당위(행위자 생략),14,0.78
+AREO1644,MN,행위자 범주 없는 당위 문장,59,33.33
+AREO1644,MS,2인칭 대상 당위 문장,33,18.64
+AREO1644,MP%,당위 중 수동 비율(%),,4.86

@@ -1,0 +1,22 @@
+﻿# 구간 분할 방식을 토큰 등분→문장 수 등분으로 바꿔도 최고 구간이 유지되는지 확인.
+작품,축,최고 구간(토큰 등분),최고 구간(문장 수 등분),판정
+DDD1643,A1,Q1,Q1,일치
+DDD1643,A2,Q2,Q4,불일치
+DDD1643,A3,Q3,Q3,일치
+DDD1643,A4,Q4,Q3,불일치
+DDD1643,A5,Q5,Q5,일치
+DDD1644_epistle,A1,Q3,Q3,일치
+DDD1644_epistle,A2,Q3,Q3,일치
+DDD1644_epistle,A3,Q4,Q4,일치
+DDD1644_epistle,A4,Q4,Q4,일치
+DDD1644_epistle,A5,Q2,Q1,불일치
+DDD1644_body,A1,Q1,Q1,일치
+DDD1644_body,A2,Q3,Q3,일치
+DDD1644_body,A3,Q4,Q3,불일치
+DDD1644_body,A4,Q3,Q4,불일치
+DDD1644_body,A5,Q5,Q5,일치
+AREO1644,A1,Q5,Q5,일치
+AREO1644,A2,Q5,Q2,불일치
+AREO1644,A3,Q3,Q3,일치
+AREO1644,A4,Q1,Q1,일치
+AREO1644,A5,Q3,Q3,일치
