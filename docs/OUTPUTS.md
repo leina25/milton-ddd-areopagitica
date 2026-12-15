@@ -42,3 +42,12 @@ Abbreviations: DDD43 = 1643 first edition; BODY = 1644 Books I–II; EP = 1644 e
 | T-1 … T-4 | Profile and keyness of EP |
 | COLL_3 | Collocates of conscience, AREO vs TOL |
 | W_1, W_2 | Word-level comparison with the Dartmouth and Wikisource witnesses (`--witness` only) |
+
+## Companion materials (v1.3.5, outside the checksum check)
+
+| Path | Content |
+|---|---|
+| `corpus/citations/citation_map.tsv` | Printed page of every one of the 1,486 sentences; columns `Corpus`, `No.`, `Book`, `Chapter`, `Para`, `OrigPage`, `Signature`, `PageConfidence` (`exact` / `bounded_range`), `SourceBasis`, `English` |
+| `corpus/bilingual_ko/*.tsv` | Korean parallel text, one file per corpus, same `No.` as `corpus/sentences/`; `Milton_1643_1644_한영대조_전체문장.xlsx` holds all 1,486 sentences in five sheets |
+
+Unlike the `output/` tables above, these are not compared against `expected/tables.sha256`; `reproduce.py` neither writes nor checks them.
