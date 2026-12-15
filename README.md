@@ -118,9 +118,9 @@ Generative AI was used openly in this project, and how it was used is documented
 
 Please cite both the dataset and the dissertation. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.4) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24883832
+> Kim, Suyung. (2026). *Milton's Divorce Tracts and Areopagitica: Original-Spelling Corpus and Reproducible Analysis Pipeline* (Version 1.3.5) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25246975
 
-All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.4 is this version (https://doi.org/10.5281/zenodo.24883832): it aligns the verdict column of `TOPIC_2` with table 5.6 and adds `S1-3d`, and changes no number in the earlier tables. The version cited in the dissertation is Version 1.3.4; Versions 1.3.1–1.3.3 changed no number reported there (label fixes, four appendix tables, and the verification record).
+All versions: https://doi.org/10.5281/zenodo.24857903 (concept DOI). Version 1.3.5 is this version (https://doi.org/10.5281/zenodo.25246975): it adds the page-number citation map and the Korean parallel text, and changes no number in the earlier tables. The version cited in the dissertation is Version 1.3.4; Versions 1.3.1–1.3.3 changed no number reported there (label fixes, four appendix tables, and the verification record).
 
 ## License
 
